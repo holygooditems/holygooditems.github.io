@@ -213,7 +213,7 @@
     }
     var words = t.split(' ').filter(Boolean);
     return function (it) {
-      var hay = (it.no + '번 ' + it.name + ' ' + (it.price || '')).toLowerCase();
+      var hay = (it.no + '번 ' + it.name).toLowerCase();
       return words.every(function (w) { return hay.indexOf(w) !== -1; });
     };
   }
@@ -246,7 +246,6 @@
         '<div class="body">' +
           '<div class="meta">' +
             '<span class="badge' + (it.no ? '' : ' zero') + '">' + (it.no ? it.no + '번' : '번호 없음') + '</span>' +
-            (it.price ? '<span class="price">' + esc(it.price) + '</span>' : '') +
           '</div>' +
           '<p class="name">' + highlight(it.name, query) + '</p>' +
           (it.url
