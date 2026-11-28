@@ -1,99 +1,29 @@
 {
-  "updatedAt": "2026-11-28T19:55:00+09:00",
+  "updatedAt": "2026-11-28T14:26:18.659Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
     {
-      "no": 1,
-      "name": "베르데리필 리필 매직캔 호환 리필 쓰레기 봉투 베이비 파우더향 280",
-      "price": "10,900원",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8380989&pageKey=9407932009&itemId=27950939461&vendorItemId=94909139290&traceid=V0-113-7400437e6acda69d&pt=0&slot=1",
-      "image": "./images/1.jpg",
+      "no": 12,
+      "name": "쿠잉전자 레트로 전자레인지 다이얼식 20L 퓨어크림, MC-RCR20A",
+      "price": "",
+      "url": "https://link.coupang.com/a/i29DDZZwqq",
+      "image": "./images/12.jpg",
       "coupang": true,
-      "jobId": "e1b89c7a-9de2-454c-8fc3-aec9c9f10e6f",
-      "createdAt": "2026-10-31T04:10:20.326Z"
+      "jobId": "ecaef895-fc5f-40e7-b615-11e4ad33e245",
+      "createdAt": "2026-11-28T14:20:36.699Z"
     },
     {
-      "no": 2,
-      "name": "코코리브 보온보냉 316스텐 텀블러 보온병, 1개, 600ml, 블랙",
-      "price": "18,900원",
-      "url": "https://link.coupang.com/a/iilzY1cvK0",
-      "image": "./images/2.jpg",
+      "no": 11,
+      "name": "1+1 겨울 기모 사이드 스냅 와이드 트레이닝 팬츠",
+      "price": "",
+      "url": "https://link.coupang.com/a/i28e9hqwIC",
+      "image": "./images/11.jpg",
       "coupang": true,
-      "jobId": "6d46f468-3e59-4343-b802-1eefbf87379e",
-      "createdAt": "2026-10-31T09:24:05.432Z"
-    },
-    {
-      "no": 3,
-      "name": "탐사 향기나는 기저귀 쓰레기봉투 베이비파우더향 100p",
-      "price": "5,000원",
-      "url": "https://link.coupang.com/a/iiIkMm00US",
-      "image": "./images/3.jpg",
-      "coupang": true,
-      "jobId": "25125b7e-a5da-4658-a636-c41910ee22d7",
-      "createdAt": "2026-10-31T14:16:28.833Z"
-    },
-    {
-      "no": 4,
-      "name": "가성비가브랜드다 더도톰한 3겹 뽑아쓰는 식품용 키친타올, 100매, 27개",
-      "price": "29,100원",
-      "url": "https://link.coupang.com/a/iiKGTTrBdY",
-      "image": "./images/4.jpg",
-      "coupang": true,
-      "jobId": "fb957951-ab8b-4bd8-b0e9-53361f300c8d",
-      "createdAt": "2026-10-31T15:13:56.569Z"
-    },
-    {
-      "no": 5,
-      "name": "세탁조 미니 세탁기, 완전 자동, 휴대용, 칸막이형, 가정용, 속옷, 양말 및 기타 의류 세탁용.ED89FG4",
-      "price": "788,000원",
-      "url": "https://link.coupang.com/a/ilZL57ITqS",
-      "image": "./images/5.jpg",
-      "coupang": true,
-      "jobId": "10eb11d6-71b4-4ad1-b8b2-f1a04648a585",
-      "createdAt": "2026-11-02T14:13:40.297Z"
-    },
-    {
-      "no": 6,
-      "name": "이너홈 신선한 위생롤백 대 35cm x 45cm",
-      "price": "20,700원",
-      "url": "https://link.coupang.com/a/ipw0Q66s6C",
-      "image": "./images/6.jpg",
-      "coupang": true,
-      "jobId": "ef71a342-af55-44fe-8d70-5afdc4a95773",
-      "createdAt": "2026-11-04T17:21:03.337Z"
-    },
-    {
-      "no": 7,
-      "name": "크리스마스 트리 장식 크리스마스 소품 파티 용품 홈 오너먼트 문틀",
-      "price": "38,000원",
-      "url": "https://link.coupang.com/a/iZWccHUJZ6",
-      "image": "./images/7.jpg",
-      "coupang": true,
-      "jobId": "68b409ab-7873-4871-b1c3-cbd8a9132a3e",
-      "createdAt": "2026-11-26T15:42:17.110Z"
-    },
-    {
-      "no": 8,
-      "name": "마마꿀템 업앤다운1+1",
-      "price": "19,900원",
-      "url": "https://link.coupang.com/a/i0ysO1tgSi",
-      "image": "./images/8.jpg",
-      "coupang": true,
-      "jobId": "acf055f2-d8ef-474e-b729-f5c7d7c0a6fd",
-      "createdAt": "2026-11-27T00:45:36.515Z"
-    },
-    {
-      "no": 9,
-      "name": "PCMOS 휴대용 무선 타이어 공기압 주입기 6000mAh 자동차 차량용 전동 에어펌프 자전거 오토바이 LED, 블랙, 1개",
-      "price": "59,000원",
-      "url": "https://link.coupang.com/a/i2MSasHUYu",
-      "image": "./images/9.jpg",
-      "coupang": true,
-      "jobId": "90c7cd97-1878-4dc5-a132-c629874fe111",
-      "createdAt": "2026-11-28T09:04:10.722Z"
+      "jobId": "1d9d5cd6-481c-43a9-962e-b8f2163d6ac9",
+      "createdAt": "2026-11-28T14:02:54.052Z"
     },
     {
       "no": 10,
@@ -106,14 +36,94 @@
       "createdAt": "2026-11-28T13:31:12.815Z"
     },
     {
-      "no": 11,
-      "name": "1+1 겨울 기모 사이드 스냅 와이드 트레이닝 팬츠",
-      "price": "",
-      "url": "https://link.coupang.com/a/i28e9hqwIC",
-      "image": "./images/11.jpg",
+      "no": 9,
+      "name": "PCMOS 휴대용 무선 타이어 공기압 주입기 6000mAh 자동차 차량용 전동 에어펌프 자전거 오토바이 LED, 블랙, 1개",
+      "price": "59,000원",
+      "url": "https://link.coupang.com/a/i2MSasHUYu",
+      "image": "./images/9.jpg",
       "coupang": true,
-      "jobId": "1d9d5cd6-481c-43a9-962e-b8f2163d6ac9",
-      "createdAt": "2026-11-28T14:02:54.052Z"
+      "jobId": "90c7cd97-1878-4dc5-a132-c629874fe111",
+      "createdAt": "2026-11-28T09:04:10.722Z"
+    },
+    {
+      "no": 8,
+      "name": "마마꿀템 업앤다운1+1",
+      "price": "19,900원",
+      "url": "https://link.coupang.com/a/i0ysO1tgSi",
+      "image": "./images/8.jpg",
+      "coupang": true,
+      "jobId": "acf055f2-d8ef-474e-b729-f5c7d7c0a6fd",
+      "createdAt": "2026-11-27T00:45:36.515Z"
+    },
+    {
+      "no": 7,
+      "name": "크리스마스 트리 장식 크리스마스 소품 파티 용품 홈 오너먼트 문틀",
+      "price": "38,000원",
+      "url": "https://link.coupang.com/a/iZWccHUJZ6",
+      "image": "./images/7.jpg",
+      "coupang": true,
+      "jobId": "68b409ab-7873-4871-b1c3-cbd8a9132a3e",
+      "createdAt": "2026-11-26T15:42:17.110Z"
+    },
+    {
+      "no": 6,
+      "name": "이너홈 신선한 위생롤백 대 35cm x 45cm",
+      "price": "20,700원",
+      "url": "https://link.coupang.com/a/ipw0Q66s6C",
+      "image": "./images/6.jpg",
+      "coupang": true,
+      "jobId": "ef71a342-af55-44fe-8d70-5afdc4a95773",
+      "createdAt": "2026-11-04T17:21:03.337Z"
+    },
+    {
+      "no": 5,
+      "name": "세탁조 미니 세탁기, 완전 자동, 휴대용, 칸막이형, 가정용, 속옷, 양말 및 기타 의류 세탁용.ED89FG4",
+      "price": "788,000원",
+      "url": "https://link.coupang.com/a/ilZL57ITqS",
+      "image": "./images/5.jpg",
+      "coupang": true,
+      "jobId": "10eb11d6-71b4-4ad1-b8b2-f1a04648a585",
+      "createdAt": "2026-11-02T14:13:40.297Z"
+    },
+    {
+      "no": 4,
+      "name": "가성비가브랜드다 더도톰한 3겹 뽑아쓰는 식품용 키친타올, 100매, 27개",
+      "price": "29,100원",
+      "url": "https://link.coupang.com/a/iiKGTTrBdY",
+      "image": "./images/4.jpg",
+      "coupang": true,
+      "jobId": "fb957951-ab8b-4bd8-b0e9-53361f300c8d",
+      "createdAt": "2026-10-31T15:13:56.569Z"
+    },
+    {
+      "no": 3,
+      "name": "탐사 향기나는 기저귀 쓰레기봉투 베이비파우더향 100p",
+      "price": "5,000원",
+      "url": "https://link.coupang.com/a/iiIkMm00US",
+      "image": "./images/3.jpg",
+      "coupang": true,
+      "jobId": "25125b7e-a5da-4658-a636-c41910ee22d7",
+      "createdAt": "2026-10-31T14:16:28.833Z"
+    },
+    {
+      "no": 2,
+      "name": "코코리브 보온보냉 316스텐 텀블러 보온병, 1개, 600ml, 블랙",
+      "price": "18,900원",
+      "url": "https://link.coupang.com/a/iilzY1cvK0",
+      "image": "./images/2.jpg",
+      "coupang": true,
+      "jobId": "6d46f468-3e59-4343-b802-1eefbf87379e",
+      "createdAt": "2026-10-31T09:24:05.432Z"
+    },
+    {
+      "no": 1,
+      "name": "베르데리필 리필 매직캔 호환 리필 쓰레기 봉투 베이비 파우더향 280",
+      "price": "10,900원",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8380989&pageKey=9407932009&itemId=27950939461&vendorItemId=94909139290&traceid=V0-113-7400437e6acda69d&pt=0&slot=1",
+      "image": "./images/1.jpg",
+      "coupang": true,
+      "jobId": "e1b89c7a-9de2-454c-8fc3-aec9c9f10e6f",
+      "createdAt": "2026-10-31T04:10:20.326Z"
     }
   ]
 }
