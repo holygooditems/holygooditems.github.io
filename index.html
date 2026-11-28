@@ -195,7 +195,6 @@
   var statusEl = document.getElementById('status');
   var items = [];
   var current = '';      // 지금 화면에 그려진 필터
-  var pendingHash = null;
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -276,7 +275,6 @@
       ? '검색 결과 ' + shown.length + '개'
       : '전체 ' + items.length + '개 상품';
     clearEl.classList.toggle('show', !!current);
-    if (pendingHash) { var h = pendingHash; pendingHash = null; focusNo(h); }
   }
 
   function focusNo(n, scroll) {
@@ -302,8 +300,7 @@
   function applyHash() {
     var n = fromHash();
     if (n == null) return;
-    var exact = '#n' + n;
-    if (current && !/^\s*$/.test(current)) { qEl.value = ''; render(''); }
+    if (current) { qEl.value = ''; render(''); }
     if (!focusNo(n)) {
       // 필터 때문에 안 보이면 전체 목록에서 다시 찾기
       qEl.value = ''; render('');
