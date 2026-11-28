@@ -1,59 +1,19 @@
 {
-  "updatedAt": "2026-11-28T22:42:34.612Z",
+  "updatedAt": "2026-11-28T23:15:13.004Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
     {
-      "no": 15,
-      "name": "어반리브즈 순면 화장솜, 100매입, 150개",
-      "price": "137,410원",
-      "url": "https://link.coupang.com/a/i3Jh68Y7O0",
-      "image": "./images/15.jpg",
-      "coupang": true,
-      "jobId": "621e861c-bcf4-4e6c-8074-c9f25f788d25",
-      "createdAt": "2026-11-28T22:38:15.705Z"
-    },
-    {
-      "no": 14,
-      "name": "켄트 토들러 키즈 1세~6세 초극세모 유아칫솔 핑크 2p + 옐로우 2p + 블루 + 그린 세트 베베핀에디션, 혼합색상, 1세트",
+      "no": 16,
+      "name": "윈클리니, 열고 닫으면 청소 끝, 신기한 유리창닦이, 특허, W2P, 1개",
       "price": "",
-      "url": "https://link.coupang.com/a/i3d7xGdJQa",
-      "image": "./images/14.jpg",
+      "url": "https://link.coupang.com/a/i3LCtgkAAC",
+      "image": "./images/16.jpg",
       "coupang": true,
-      "jobId": "71241ec1-aeb8-461e-a51a-baf82b0aad10",
-      "createdAt": "2026-11-28T15:25:15.687Z"
-    },
-    {
-      "no": 13,
-      "name": "올포브 고탄력 일회용 긴 비닐 장갑 방수",
-      "price": "",
-      "url": "https://link.coupang.com/a/i3bRTIeC5J",
-      "image": "./images/13.jpg",
-      "coupang": true,
-      "jobId": "7b772cd0-6b4d-462c-a644-d2fd64459654",
-      "createdAt": "2026-11-28T14:54:11.877Z"
-    },
-    {
-      "no": 12,
-      "name": "쿠잉전자 레트로 전자레인지 다이얼식 20L 퓨어크림, MC-RCR20A",
-      "price": "",
-      "url": "https://link.coupang.com/a/i29DDZZwqq",
-      "image": "./images/12.jpg",
-      "coupang": true,
-      "jobId": "ecaef895-fc5f-40e7-b615-11e4ad33e245",
-      "createdAt": "2026-11-28T14:20:36.699Z"
-    },
-    {
-      "no": 11,
-      "name": "1+1 겨울 기모 사이드 스냅 와이드 트레이닝 팬츠",
-      "price": "",
-      "url": "https://link.coupang.com/a/i28e9hqwIC",
-      "image": "./images/11.jpg",
-      "coupang": true,
-      "jobId": "1d9d5cd6-481c-43a9-962e-b8f2163d6ac9",
-      "createdAt": "2026-11-28T14:02:54.052Z"
+      "jobId": "71024787-a88d-49ab-a120-6fc65bc4ac5b",
+      "createdAt": "2026-11-28T23:14:39.655Z"
     },
     {
       "no": 10,
