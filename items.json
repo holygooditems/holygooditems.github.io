@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-28T15:50:15.021Z",
+  "updatedAt": "2026-11-28T22:42:34.612Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 15,
+      "name": "어반리브즈 순면 화장솜, 100매입, 150개",
+      "price": "137,410원",
+      "url": "https://link.coupang.com/a/i3Jh68Y7O0",
+      "image": "./images/15.jpg",
+      "coupang": true,
+      "jobId": "621e861c-bcf4-4e6c-8074-c9f25f788d25",
+      "createdAt": "2026-11-28T22:38:15.705Z"
+    },
     {
       "no": 14,
       "name": "켄트 토들러 키즈 1세~6세 초극세모 유아칫솔 핑크 2p + 옐로우 2p + 블루 + 그린 세트 베베핀에디션, 혼합색상, 1세트",
