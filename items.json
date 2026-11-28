@@ -94,6 +94,26 @@
       "coupang": true,
       "jobId": "90c7cd97-1878-4dc5-a132-c629874fe111",
       "createdAt": "2026-11-28T09:04:10.722Z"
+    },
+    {
+      "no": 10,
+      "name": "지샵 전동 눈썹 정리기",
+      "price": "6,400원",
+      "url": "https://link.coupang.com/a/i25XJUDbR6",
+      "image": "./images/10.jpg",
+      "coupang": true,
+      "jobId": "2fdd6ea7-237a-46e3-8985-e4b0db1c4f59",
+      "createdAt": "2026-11-28T13:31:12.815Z"
+    },
+    {
+      "no": 11,
+      "name": "1+1 겨울 기모 사이드 스냅 와이드 트레이닝 팬츠",
+      "price": "",
+      "url": "https://link.coupang.com/a/i28e9hqwIC",
+      "image": "./images/11.jpg",
+      "coupang": true,
+      "jobId": "1d9d5cd6-481c-43a9-962e-b8f2163d6ac9",
+      "createdAt": "2026-11-28T14:02:54.052Z"
     }
   ]
 }
