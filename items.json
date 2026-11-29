@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-29T10:53:33+09:00",
+  "updatedAt": "2026-11-29T02:39:49.120Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 19,
+      "name": "눈덩이 발사기 눈싸움 장난감 눈뭉치 투척기 겨울 야외 눈놀이 도구 슈터 눈싸움 용품 총 모형 공룡",
+      "price": "",
+      "url": "https://link.coupang.com/a/i30eP1RSou",
+      "image": "./images/19.jpg",
+      "coupang": true,
+      "jobId": "aa5b496a-d4c5-4d0c-bf79-dad72c4b8ea2",
+      "createdAt": "2026-11-29T02:38:48.825Z"
+    },
     {
       "no": 18,
       "name": "얼음3초컷 텀블러 믹서기 무선 휴대용 미니 블렌더, 크림 화이트",
@@ -17,7 +27,7 @@
     },
     {
       "no": 17,
-      "name": "접착식 다용도 슬라이딩 선반, 단일색상",
+      "name": "무타공 접착식 다용도 슬라이딩 선반, 단일색상",
       "price": "18,040원",
       "url": "https://link.coupang.com/a/i3S0OOoe9A",
       "image": "./images/17.jpg",
