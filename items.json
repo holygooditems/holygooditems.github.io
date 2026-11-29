@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:15:14.504Z",
+  "updatedAt": "2026-11-29T09:45:00+09:00",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
@@ -7,7 +7,7 @@
   "items": [
     {
       "no": 16,
-      "name": "윈클리니, 열고 닫으면 청소 끝, 신기한 유리창닦이, 특허, W2P, 1개",
+      "name": "열고 닫으면 청소 끝, 신기한 유리창닦이",
       "price": "",
       "url": "https://link.coupang.com/a/i3LCtgkAAC",
       "image": "./images/16.jpg",
@@ -17,7 +17,7 @@
     },
     {
       "no": 10,
-      "name": "지샵 전동 눈썹 정리기",
+      "name": "전동 눈썹 정리기",
       "price": "6,400원",
       "url": "https://link.coupang.com/a/i25XJUDbR6",
       "image": "./images/10.jpg",
@@ -27,7 +27,7 @@
     },
     {
       "no": 9,
-      "name": "PCMOS 휴대용 무선 타이어 공기압 주입기 6000mAh 자동차 차량용 전동 에어펌프 자전거 오토바이 LED, 블랙, 1개",
+      "name": "휴대용 무선 타이어 공기압 주입기 6000mAh 자동차 차량용 전동 에어펌프 자전거 오토바이 LED, 블랙",
       "price": "59,000원",
       "url": "https://link.coupang.com/a/i2MSasHUYu",
       "image": "./images/9.jpg",
@@ -37,7 +37,7 @@
     },
     {
       "no": 8,
-      "name": "마마꿀템 업앤다운1+1",
+      "name": "업앤다운 1+1",
       "price": "19,900원",
       "url": "https://link.coupang.com/a/i0ysO1tgSi",
       "image": "./images/8.jpg",
@@ -57,7 +57,7 @@
     },
     {
       "no": 6,
-      "name": "이너홈 신선한 위생롤백 대 35cm x 45cm",
+      "name": "신선한 위생롤백 대 35cm x 45cm",
       "price": "20,700원",
       "url": "https://link.coupang.com/a/ipw0Q66s6C",
       "image": "./images/6.jpg",
@@ -67,7 +67,7 @@
     },
     {
       "no": 5,
-      "name": "세탁조 미니 세탁기, 완전 자동, 휴대용, 칸막이형, 가정용, 속옷, 양말 및 기타 의류 세탁용.ED89FG4",
+      "name": "세탁조 미니 세탁기, 완전 자동, 휴대용, 칸막이형, 가정용, 속옷, 양말 및 기타 의류 세탁용",
       "price": "788,000원",
       "url": "https://link.coupang.com/a/ilZL57ITqS",
       "image": "./images/5.jpg",
@@ -77,7 +77,7 @@
     },
     {
       "no": 4,
-      "name": "가성비가브랜드다 더도톰한 3겹 뽑아쓰는 식품용 키친타올, 100매, 27개",
+      "name": "더도톰한 3겹 뽑아쓰는 식품용 키친타올, 100매, 27개",
       "price": "29,100원",
       "url": "https://link.coupang.com/a/iiKGTTrBdY",
       "image": "./images/4.jpg",
@@ -87,7 +87,7 @@
     },
     {
       "no": 3,
-      "name": "탐사 향기나는 기저귀 쓰레기봉투 베이비파우더향 100p",
+      "name": "향기나는 기저귀 쓰레기봉투 베이비파우더향 100p",
       "price": "5,000원",
       "url": "https://link.coupang.com/a/iiIkMm00US",
       "image": "./images/3.jpg",
@@ -97,7 +97,7 @@
     },
     {
       "no": 2,
-      "name": "코코리브 보온보냉 316스텐 텀블러 보온병, 1개, 600ml, 블랙",
+      "name": "보온보냉 316스텐 텀블러 보온병, 600ml, 블랙",
       "price": "18,900원",
       "url": "https://link.coupang.com/a/iilzY1cvK0",
       "image": "./images/2.jpg",
@@ -107,7 +107,7 @@
     },
     {
       "no": 1,
-      "name": "베르데리필 리필 매직캔 호환 리필 쓰레기 봉투 베이비 파우더향 280",
+      "name": "기저귀 쓰레기통 호환 리필 봉투 베이비 파우더향 280",
       "price": "10,900원",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8380989&pageKey=9407932009&itemId=27950939461&vendorItemId=94909139290&traceid=V0-113-7400437e6acda69d&pt=0&slot=1",
       "image": "./images/1.jpg",
