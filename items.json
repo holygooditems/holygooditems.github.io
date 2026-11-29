@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-29T05:30:14.845Z",
+  "updatedAt": "2026-11-29T06:09:25.445Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 25,
+      "name": "무시동히터 4구 저소음 소음기 12V 24V 220V 겸용 이동식 일체형 캠핑 차박 화물차 낚시 난방기",
+      "price": "149,900원",
+      "url": "https://link.coupang.com/a/i4fdqtWj1w",
+      "image": "./images/25.jpg",
+      "coupang": true,
+      "jobId": "f4d62e9b-e022-40d5-82d6-a8b43185f771",
+      "createdAt": "2026-11-29T06:01:56.106Z"
+    },
     {
       "no": 24,
       "name": "듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p",
