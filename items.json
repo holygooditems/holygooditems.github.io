@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-29T02:39:50.559Z",
+  "updatedAt": "2026-11-29T03:14:36.344Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 20,
+      "name": "온도조절 빵빵이 보조배터리 손난로 9600mAh, 샌드",
+      "price": "42,400원",
+      "url": "https://link.coupang.com/a/i32B6MCQbA",
+      "image": "./images/20.jpg",
+      "coupang": true,
+      "jobId": "dc5dd14e-3b31-4ae8-9619-1908f6a47058",
+      "createdAt": "2026-11-29T03:11:59.607Z"
+    },
     {
       "no": 19,
       "name": "눈덩이 발사기 눈싸움 장난감 눈뭉치 투척기 겨울 야외 눈놀이 도구 슈터 눈싸움 용품 총 모형 공룡",
