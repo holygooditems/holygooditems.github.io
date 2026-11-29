@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-29T03:14:37.855Z",
+  "updatedAt": "2026-11-29T03:47:13.262Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 21,
+      "name": "미니온풍기 가정용 욕실 사무실 화장실 온풍기 캠핑용 터치",
+      "price": "",
+      "url": "https://link.coupang.com/a/i343YZaK4W",
+      "image": "./images/21.jpg",
+      "coupang": true,
+      "jobId": "0a7a2598-014c-4d70-94f4-f2146a46a75a",
+      "createdAt": "2026-11-29T03:46:18.178Z"
+    },
     {
       "no": 20,
       "name": "온도조절 빵빵이 보조배터리 손난로 9600mAh, 샌드",
