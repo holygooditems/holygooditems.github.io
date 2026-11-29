@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-29T01:00:34.522Z",
+  "updatedAt": "2026-11-29T01:34:15.741Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 18,
+      "name": "얼음3초컷 씨스영 텀블러 믹서기 무선 휴대용 미니 블렌더, 크림 화이트",
+      "price": "37,250원",
+      "url": "https://link.coupang.com/a/i3VyQIaUma",
+      "image": "./images/18.jpg",
+      "coupang": true,
+      "jobId": "5552001e-0f18-4a2f-8517-fa8453f490bf",
+      "createdAt": "2026-11-29T01:32:33.085Z"
+    },
     {
       "no": 17,
       "name": "접착식 다용도 슬라이딩 선반, 단일색상",
