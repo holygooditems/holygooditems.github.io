@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-29T03:47:14.717Z",
+  "updatedAt": "2026-11-29T04:21:45.903Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 22,
+      "name": "차량용 스노우체인 편리하게 붙이는 스노우패치",
+      "price": "",
+      "url": "https://link.coupang.com/a/i37xbZLtBc",
+      "image": "./images/22.jpg",
+      "coupang": true,
+      "jobId": "f1fdee45-69cf-4824-bc11-8629bbc642d0",
+      "createdAt": "2026-11-29T04:19:02.427Z"
+    },
     {
       "no": 21,
       "name": "미니온풍기 가정용 욕실 사무실 화장실 온풍기 캠핑용 터치",
