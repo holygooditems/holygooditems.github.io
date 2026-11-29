@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-29T04:55:03.439Z",
+  "updatedAt": "2026-11-29T05:30:13.181Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 24,
+      "name": "듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p",
+      "price": "",
+      "url": "https://link.coupang.com/a/i4clisxrkO",
+      "image": "./images/24.jpg",
+      "coupang": true,
+      "jobId": "440890c5-ade8-4af1-a2e5-111ccf3087bb",
+      "createdAt": "2026-11-29T05:27:19.033Z"
+    },
     {
       "no": 23,
       "name": "유아용 튜브 물총 튜브, 6개, 오리",
