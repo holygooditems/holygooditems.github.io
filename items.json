@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-29T06:09:27.318Z",
+  "updatedAt": "2026-11-29T06:25:51.760Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 26,
+      "name": "발열조끼 28구역 3단계 방한패딩 작업복 배달 러닝 경량 근무복등산 낚시용+20000mAh 보조배터리",
+      "price": "72,800원",
+      "url": "https://link.coupang.com/a/i4goEvIsBU",
+      "image": "./images/26.jpg",
+      "coupang": true,
+      "jobId": "f1f34f8e-6989-4b34-ba99-e34722894729",
+      "createdAt": "2026-11-29T06:20:49.152Z"
+    },
     {
       "no": 25,
       "name": "무시동히터 4구 저소음 소음기 12V 24V 220V 겸용 이동식 일체형 캠핑 차박 화물차 낚시 난방기",
