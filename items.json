@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-29T09:45:00+09:00",
+  "updatedAt": "2026-11-29T01:00:32.868Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 17,
+      "name": "접착식 다용도 슬라이딩 선반, 단일색상",
+      "price": "18,040원",
+      "url": "https://link.coupang.com/a/i3S0OOoe9A",
+      "image": "./images/17.jpg",
+      "coupang": true,
+      "jobId": "8652980f-81c9-4015-bfca-1b3a5fa76a06",
+      "createdAt": "2026-11-29T00:57:33.666Z"
+    },
     {
       "no": 16,
       "name": "열고 닫으면 청소 끝, 신기한 유리창닦이",
@@ -37,7 +47,7 @@
     },
     {
       "no": 8,
-      "name": "업앤다운 1+1",
+      "name": "업앤다운1+1",
       "price": "19,900원",
       "url": "https://link.coupang.com/a/i0ysO1tgSi",
       "image": "./images/8.jpg",
@@ -107,7 +117,7 @@
     },
     {
       "no": 1,
-      "name": "기저귀 쓰레기통 호환 리필 봉투 베이비 파우더향 280",
+      "name": "리필 호환 리필 쓰레기 봉투 베이비 파우더향 280",
       "price": "10,900원",
       "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8380989&pageKey=9407932009&itemId=27950939461&vendorItemId=94909139290&traceid=V0-113-7400437e6acda69d&pt=0&slot=1",
       "image": "./images/1.jpg",
