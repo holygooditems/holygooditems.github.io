@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-30T03:51:56.790Z",
+  "updatedAt": "2026-11-30T05:02:11.564Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 31,
+      "name": "KC인증 겸용 발열장갑 반장갑 3단 온도조절 60분 자동전원차단 PI 발열시트 3000mAh 분리형 배터리 C-type 유선 충전 세탁가",
+      "price": "",
+      "url": "https://link.coupang.com/a/i5PkBjowqi",
+      "image": "./images/31.jpg",
+      "coupang": true,
+      "jobId": "854409c5-2f7e-420c-b3e6-ce653c363342",
+      "createdAt": "2026-11-30T05:01:05.235Z"
+    },
     {
       "no": 30,
       "name": "프리미엄 직사각형 미니 화로 듀얼와이드 + 에탄올 고체 연료 30g x 20p 세트",
