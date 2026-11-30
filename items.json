@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-30T02:46:38.022Z",
+  "updatedAt": "2026-11-30T03:18:59.930Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 29,
+      "name": "스위스밀리터리 온열조끼 방한조끼 발열조끼 히트미",
+      "price": "",
+      "url": "https://link.coupang.com/a/i5HXg7ZJn2",
+      "image": "./images/29.jpg",
+      "coupang": true,
+      "jobId": "c082933a-2905-42db-8c4a-bb5198822a83",
+      "createdAt": "2026-11-30T03:17:15.140Z"
+    },
     {
       "no": 28,
       "name": "PTC 소형 전기 난로 불멍 히터 캠핑 온풍기, 아이보리",
