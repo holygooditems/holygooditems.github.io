@@ -1,29 +1,19 @@
 {
-  "updatedAt": "2026-11-29T06:25:53.219Z",
+  "updatedAt": "2026-11-30T02:19:57.104Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
     {
-      "no": 26,
-      "name": "발열조끼 28구역 3단계 방한패딩 작업복 배달 러닝 경량 근무복등산 낚시용+20000mAh 보조배터리",
-      "price": "72,800원",
-      "url": "https://link.coupang.com/a/i4goEvIsBU",
-      "image": "./images/26.jpg",
+      "no": 27,
+      "name": "시마 드론, 화이트 시마 드론 세트",
+      "price": "",
+      "url": "https://link.coupang.com/a/i5DJbKcdpc",
+      "image": "./images/27.jpg",
       "coupang": true,
-      "jobId": "f1f34f8e-6989-4b34-ba99-e34722894729",
-      "createdAt": "2026-11-29T06:20:49.152Z"
-    },
-    {
-      "no": 25,
-      "name": "무시동히터 4구 저소음 소음기 12V 24V 220V 겸용 이동식 일체형 캠핑 차박 화물차 낚시 난방기",
-      "price": "149,900원",
-      "url": "https://link.coupang.com/a/i4fdqtWj1w",
-      "image": "./images/25.jpg",
-      "coupang": true,
-      "jobId": "f4d62e9b-e022-40d5-82d6-a8b43185f771",
-      "createdAt": "2026-11-29T06:01:56.106Z"
+      "jobId": "69bf568b-295d-4e22-bcd1-e1b7a5cf96c3",
+      "createdAt": "2026-11-30T02:16:50.797Z"
     },
     {
       "no": 24,
@@ -34,16 +24,6 @@
       "coupang": true,
       "jobId": "440890c5-ade8-4af1-a2e5-111ccf3087bb",
       "createdAt": "2026-11-29T05:27:19.033Z"
-    },
-    {
-      "no": 23,
-      "name": "유아용 튜브 물총 튜브, 6개, 오리",
-      "price": "",
-      "url": "https://link.coupang.com/a/i39UfDxe7U",
-      "image": "./images/23.jpg",
-      "coupang": true,
-      "jobId": "c7914079-7421-46a5-83cc-fe6c9ac66562",
-      "createdAt": "2026-11-29T04:53:49.876Z"
     },
     {
       "no": 22,
@@ -64,16 +44,6 @@
       "coupang": true,
       "jobId": "0a7a2598-014c-4d70-94f4-f2146a46a75a",
       "createdAt": "2026-11-29T03:46:18.178Z"
-    },
-    {
-      "no": 20,
-      "name": "온도조절 빵빵이 보조배터리 손난로 9600mAh, 샌드",
-      "price": "42,400원",
-      "url": "https://link.coupang.com/a/i32B6MCQbA",
-      "image": "./images/20.jpg",
-      "coupang": true,
-      "jobId": "dc5dd14e-3b31-4ae8-9619-1908f6a47058",
-      "createdAt": "2026-11-29T03:11:59.607Z"
     },
     {
       "no": 19,
