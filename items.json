@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-11-30T03:19:03.097Z",
+  "updatedAt": "2026-11-30T03:51:53.482Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 30,
+      "name": "프리미엄 직사각형 미니 화로 듀얼와이드 + 에탄올 고체 연료 30g x 20p 세트",
+      "price": "",
+      "url": "https://link.coupang.com/a/i5Kje8IZdk",
+      "image": "./images/30.jpg",
+      "coupang": true,
+      "jobId": "14f0d4da-5ad4-43e9-8243-ef6ad9999a07",
+      "createdAt": "2026-11-30T03:49:49.062Z"
+    },
     {
       "no": 29,
       "name": "스위스밀리터리 온열조끼 방한조끼 발열조끼 히트미",
