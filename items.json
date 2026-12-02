@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-02T13:50:57.381Z",
+  "updatedAt": "2026-12-02T15:11:07.619Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 54,
+      "name": "미니빔 캠핑용 휴대용 빔프로젝터",
+      "price": "",
+      "url": "https://link.coupang.com/a/i9QDwOzQHI",
+      "image": "./images/54.jpg",
+      "coupang": true,
+      "jobId": "d6a01767-d449-43ba-8fcd-6fd59c94b40e",
+      "createdAt": "2026-12-02T15:08:27.059Z"
+    },
     {
       "no": 52,
       "name": "세면대 개수대 폴딩 워터펌프 수전 스마트 폴딩 자동펌프",
