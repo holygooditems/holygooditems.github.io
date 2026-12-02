@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-02T03:41:42.527Z",
+  "updatedAt": "2026-12-02T06:03:13.627Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 44,
+      "name": "스피커 블루투스 오디오 리듬 인테리어 감성 장식 조명 앰프",
+      "price": "",
+      "url": "https://link.coupang.com/a/i9duyVszSu",
+      "image": "./images/44.jpg",
+      "coupang": true,
+      "jobId": "985e23ce-0a40-4b7a-be2c-8af325e006f5",
+      "createdAt": "2026-12-02T06:00:34.573Z"
+    },
     {
       "no": 43,
       "name": "감옥 타이머 락 몰입의방 미니 화이트",
