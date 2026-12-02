@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-02T08:33:24.640Z",
+  "updatedAt": "2026-12-02T09:46:58.901Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 48,
+      "name": "3D부풀어펜 6색",
+      "price": "",
+      "url": "https://link.coupang.com/a/i9trYazDKC",
+      "image": "./images/48.jpg",
+      "coupang": true,
+      "jobId": "c0c4d6a5-0b21-4c4c-acd8-bb3593ee76bf",
+      "createdAt": "2026-12-02T09:44:00.709Z"
+    },
     {
       "no": 45,
       "name": "프리미엄 부싯돌 키링 라이터 열쇠고리",
