@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-02T06:03:16.911Z",
+  "updatedAt": "2026-12-02T07:24:41.328Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 45,
+      "name": "프리미엄 부싯돌 키링 라이터 열쇠고리",
+      "price": "",
+      "url": "https://link.coupang.com/a/i9jjC1RLjg",
+      "image": "./images/45.jpg",
+      "coupang": true,
+      "jobId": "99df5e8e-778c-44b0-b44a-820e0101c237",
+      "createdAt": "2026-12-02T07:20:41.985Z"
+    },
     {
       "no": 44,
       "name": "스피커 블루투스 오디오 리듬 인테리어 감성 장식 조명 앰프",
