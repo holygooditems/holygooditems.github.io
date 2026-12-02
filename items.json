@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-02T03:08:53.982Z",
+  "updatedAt": "2026-12-02T03:41:38.882Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 43,
+      "name": "감옥 타이머 락 몰입의방 미니 화이트",
+      "price": "",
+      "url": "https://link.coupang.com/a/i83nvf4TJI",
+      "image": "./images/43.jpg",
+      "coupang": true,
+      "jobId": "b790bc6d-89d0-4eda-8a72-27741dea1b31",
+      "createdAt": "2026-12-02T03:40:29.987Z"
+    },
     {
       "no": 42,
       "name": "고속 usb 스위치 usb 멀티 개별 데스크탑 노트북 충전",
