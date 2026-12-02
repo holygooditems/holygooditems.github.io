@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-02T15:11:11.824Z",
+  "updatedAt": "2026-12-02T16:03:46.916Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 55,
+      "name": "미니 가방 실러 2 in 1 충전식 가방 실러 히트 씰 커터 자석 포함 비닐 봉투 스낵 백용 가방 재밀봉 기계",
+      "price": "",
+      "url": "https://link.coupang.com/a/i9UjL3TqDs",
+      "image": "./images/55.jpg",
+      "coupang": true,
+      "jobId": "3bef4909-6e6f-4b12-85d8-25447e123b90",
+      "createdAt": "2026-12-02T15:59:00.721Z"
+    },
     {
       "no": 54,
       "name": "미니빔 캠핑용 휴대용 빔프로젝터",
