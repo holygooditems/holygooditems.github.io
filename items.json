@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-02T02:31:30.395Z",
+  "updatedAt": "2026-12-02T03:08:51.322Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 42,
+      "name": "고속 usb 스위치 usb 멀티 개별 데스크탑 노트북 충전",
+      "price": "",
+      "url": "https://link.coupang.com/a/i8015UxPu8",
+      "image": "./images/42.jpg",
+      "coupang": true,
+      "jobId": "838f0c86-2365-4ac1-8dee-de8915a3a998",
+      "createdAt": "2026-12-02T03:06:52.348Z"
+    },
     {
       "no": 41,
       "name": "출퇴근 출장용 USB 충전",
