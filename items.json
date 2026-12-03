@@ -1,30 +1,10 @@
 {
-  "updatedAt": "2026-12-03T13:58:51.629Z",
+  "updatedAt": "2026-12-03T20:21:47.031Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
-    {
-      "no": 57,
-      "name": "Homall 전동 높이조절 스탠딩 책상 이동식 공부 사무 게임용 조절 스탠드 테이블",
-      "price": "",
-      "url": "https://link.coupang.com/a/jbqmfrXdTN",
-      "image": "./images/57.jpg",
-      "coupang": true,
-      "jobId": "1ec1c317-b51e-45c1-9365-35308682fb87",
-      "createdAt": "2026-12-03T13:54:57.058Z"
-    },
-    {
-      "no": 56,
-      "name": "자동 낚시대 자동챔질 민물 원투낚시 장어낚시 하드 경질대",
-      "price": "",
-      "url": "https://link.coupang.com/a/jaEAgClYiG",
-      "image": "./images/56.jpg",
-      "coupang": true,
-      "jobId": "7d89666e-7ad9-47bf-abb6-e01578756923",
-      "createdAt": "2026-12-03T02:48:53.312Z"
-    },
     {
       "no": 55,
       "name": "미니 가방 실러 2 in 1 충전식 가방 실러 히트 씰 커터 자석 포함 비닐 봉투 스낵 백용 가방 재밀봉 기계",
@@ -34,86 +14,6 @@
       "coupang": true,
       "jobId": "3bef4909-6e6f-4b12-85d8-25447e123b90",
       "createdAt": "2026-12-02T15:59:00.721Z"
-    },
-    {
-      "no": 50,
-      "name": "스크린대디3 스크린밥1 총수량 휴대폰 테블릿 액정 클리너 스티커",
-      "price": "",
-      "url": "https://link.coupang.com/a/i9BEqegPfw",
-      "image": "./images/50.jpg",
-      "coupang": true,
-      "jobId": "20c517e0-dab2-4252-b640-d730e90c9091",
-      "createdAt": "2026-12-02T11:39:33.243Z"
-    },
-    {
-      "no": 49,
-      "name": "TV 폰 거치대 - 레트로 스크린 증폭기, 안티 블루라이트 휴대용 독 아이폰/안드로이드 호환 영화감상 데스크탑액세서리 블루라이트차단",
-      "price": "",
-      "url": "https://link.coupang.com/a/i9v1P4Yu2m",
-      "image": "./images/49.jpg",
-      "coupang": true,
-      "jobId": "ac1e2f0b-3a6c-4013-9ca4-e6c53c7cde9b",
-      "createdAt": "2026-12-02T10:17:24.299Z"
-    },
-    {
-      "no": 45,
-      "name": "프리미엄 부싯돌 키링 라이터 열쇠고리",
-      "price": "",
-      "url": "https://link.coupang.com/a/i9jjC1RLjg",
-      "image": "./images/45.jpg",
-      "coupang": true,
-      "jobId": "99df5e8e-778c-44b0-b44a-820e0101c237",
-      "createdAt": "2026-12-02T07:20:41.985Z"
-    },
-    {
-      "no": 44,
-      "name": "스피커 블루투스 오디오 리듬 인테리어 감성 장식 조명 앰프",
-      "price": "",
-      "url": "https://link.coupang.com/a/i9duyVszSu",
-      "image": "./images/44.jpg",
-      "coupang": true,
-      "jobId": "985e23ce-0a40-4b7a-be2c-8af325e006f5",
-      "createdAt": "2026-12-02T06:00:34.573Z"
-    },
-    {
-      "no": 43,
-      "name": "감옥 타이머 락 몰입의방 미니 화이트",
-      "price": "",
-      "url": "https://link.coupang.com/a/i83nvf4TJI",
-      "image": "./images/43.jpg",
-      "coupang": true,
-      "jobId": "b790bc6d-89d0-4eda-8a72-27741dea1b31",
-      "createdAt": "2026-12-02T03:40:29.987Z"
-    },
-    {
-      "no": 42,
-      "name": "고속 usb 스위치 usb 멀티 개별 데스크탑 노트북 충전",
-      "price": "",
-      "url": "https://link.coupang.com/a/i8015UxPu8",
-      "image": "./images/42.jpg",
-      "coupang": true,
-      "jobId": "838f0c86-2365-4ac1-8dee-de8915a3a998",
-      "createdAt": "2026-12-02T03:06:52.348Z"
-    },
-    {
-      "no": 41,
-      "name": "출퇴근 출장용 USB 충전",
-      "price": "",
-      "url": "https://link.coupang.com/a/i8YmwBvQzc",
-      "image": "./images/41.jpg",
-      "coupang": true,
-      "jobId": "7e8c1efc-8b03-485d-b6a9-daee474f04fd",
-      "createdAt": "2026-12-02T02:30:29.242Z"
-    },
-    {
-      "no": 40,
-      "name": "스마트 회전 워터탭 욕실 욕조전용 수전탭 온감 다기능 수도꽃이 led",
-      "price": "",
-      "url": "https://link.coupang.com/a/i8VLabyfGC",
-      "image": "./images/40.jpg",
-      "coupang": true,
-      "jobId": "add64060-376e-46a9-b92f-7660b1c1a156",
-      "createdAt": "2026-12-02T01:53:38.410Z"
     },
     {
       "no": 36,
@@ -134,16 +34,6 @@
       "coupang": true,
       "jobId": "54004dff-da17-4a9b-8a8b-4440ce8c479f",
       "createdAt": "2026-11-30T19:00:59.631Z"
-    },
-    {
-      "no": 33,
-      "name": "차량 눈 치우는 도구 스크래치세이프 자동차 성에제거 눈쓸개",
-      "price": "",
-      "url": "https://link.coupang.com/a/i6aot6KcY8",
-      "image": "./images/33.jpg",
-      "coupang": true,
-      "jobId": "54cbff13-abd9-4cc4-9fe2-42c956c51807",
-      "createdAt": "2026-11-30T09:54:48.473Z"
     },
     {
       "no": 32,
@@ -174,26 +64,6 @@
       "coupang": true,
       "jobId": "14f0d4da-5ad4-43e9-8243-ef6ad9999a07",
       "createdAt": "2026-11-30T03:49:49.062Z"
-    },
-    {
-      "no": 29,
-      "name": "온열조끼 방한조끼 발열조끼 히트미",
-      "price": "",
-      "url": "https://link.coupang.com/a/i5HXg7ZJn2",
-      "image": "./images/29.jpg",
-      "coupang": true,
-      "jobId": "c082933a-2905-42db-8c4a-bb5198822a83",
-      "createdAt": "2026-11-30T03:17:15.140Z"
-    },
-    {
-      "no": 28,
-      "name": "PTC 소형 전기 난로 불멍 히터 캠핑 온풍기, 아이보리",
-      "price": "",
-      "url": "https://link.coupang.com/a/i5FCCgZc2C",
-      "image": "./images/28.jpg",
-      "coupang": true,
-      "jobId": "19dff5c7-9237-4cb3-88ae-db9f487b98da",
-      "createdAt": "2026-11-30T02:44:54.002Z"
     },
     {
       "no": 24,
