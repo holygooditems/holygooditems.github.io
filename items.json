@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-02T16:03:49.646Z",
+  "updatedAt": "2026-12-03T02:50:04.626Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 56,
+      "name": "자동 낚시대 자동챔질 민물 원투낚시 장어낚시 하드 경질대",
+      "price": "",
+      "url": "https://link.coupang.com/a/jaEAgClYiG",
+      "image": "./images/56.jpg",
+      "coupang": true,
+      "jobId": "7d89666e-7ad9-47bf-abb6-e01578756923",
+      "createdAt": "2026-12-03T02:48:53.312Z"
+    },
     {
       "no": 55,
       "name": "미니 가방 실러 2 in 1 충전식 가방 실러 히트 씰 커터 자석 포함 비닐 봉투 스낵 백용 가방 재밀봉 기계",
@@ -14,36 +24,6 @@
       "coupang": true,
       "jobId": "3bef4909-6e6f-4b12-85d8-25447e123b90",
       "createdAt": "2026-12-02T15:59:00.721Z"
-    },
-    {
-      "no": 54,
-      "name": "미니빔 캠핑용 휴대용 빔프로젝터",
-      "price": "",
-      "url": "https://link.coupang.com/a/i9QDwOzQHI",
-      "image": "./images/54.jpg",
-      "coupang": true,
-      "jobId": "d6a01767-d449-43ba-8fcd-6fd59c94b40e",
-      "createdAt": "2026-12-02T15:08:27.059Z"
-    },
-    {
-      "no": 52,
-      "name": "세면대 개수대 폴딩 워터펌프 수전 스마트 폴딩 자동펌프",
-      "price": "",
-      "url": "https://link.coupang.com/a/i9KQHJaT0K",
-      "image": "./images/52.jpg",
-      "coupang": true,
-      "jobId": "f56144da-64a7-4c90-9851-28a64dc88b28",
-      "createdAt": "2026-12-02T13:48:01.766Z"
-    },
-    {
-      "no": 51,
-      "name": "한경희생활과학 초저소음 물멍 무드등 초음파 가습기",
-      "price": "",
-      "url": "https://link.coupang.com/a/i9HTlODDgG",
-      "image": "./images/51.jpg",
-      "coupang": true,
-      "jobId": "9cf0259e-fc06-48c4-a4e6-8b456f545281",
-      "createdAt": "2026-12-02T13:04:57.633Z"
     },
     {
       "no": 50,
@@ -64,16 +44,6 @@
       "coupang": true,
       "jobId": "ac1e2f0b-3a6c-4013-9ca4-e6c53c7cde9b",
       "createdAt": "2026-12-02T10:17:24.299Z"
-    },
-    {
-      "no": 48,
-      "name": "3D부풀어펜 6색",
-      "price": "",
-      "url": "https://link.coupang.com/a/i9trYazDKC",
-      "image": "./images/48.jpg",
-      "coupang": true,
-      "jobId": "c0c4d6a5-0b21-4c4c-acd8-bb3593ee76bf",
-      "createdAt": "2026-12-02T09:44:00.709Z"
     },
     {
       "no": 45,
@@ -137,7 +107,7 @@
     },
     {
       "no": 36,
-      "name": "열쇠고리 성냥 라이터 키체인 평생 열쇠고리형 충전 10000회 캠핑용 키링 방풍",
+      "name": "Mexholin열쇠고리 라이터 키체인 평생 열쇠고리형 충전 10000회 캠핑용 키링 방풍Mexholin",
       "price": "",
       "url": "https://link.coupang.com/a/i6PMJdvzVs",
       "image": "./images/36.jpg",
@@ -197,7 +167,7 @@
     },
     {
       "no": 29,
-      "name": "스위스밀리터리 온열조끼 방한조끼 발열조끼 히트미",
+      "name": "온열조끼 방한조끼 발열조끼 히트미",
       "price": "",
       "url": "https://link.coupang.com/a/i5HXg7ZJn2",
       "image": "./images/29.jpg",
@@ -334,16 +304,6 @@
       "coupang": true,
       "jobId": "ef71a342-af55-44fe-8d70-5afdc4a95773",
       "createdAt": "2026-11-04T17:21:03.337Z"
-    },
-    {
-      "no": 5,
-      "name": "세탁조 미니 세탁기, 완전 자동, 휴대용, 칸막이형, 가정용, 속옷, 양말 및 기타 의류 세탁용",
-      "price": "",
-      "url": "https://link.coupang.com/a/ilZL57ITqS",
-      "image": "./images/5.jpg",
-      "coupang": true,
-      "jobId": "10eb11d6-71b4-4ad1-b8b2-f1a04648a585",
-      "createdAt": "2026-11-02T14:13:40.297Z"
     }
   ]
 }
