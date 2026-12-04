@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-03T20:21:47.031Z",
+  "updatedAt": "2026-12-04T09:36:35.444Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 58,
+      "name": "스텐304 커터 나이프",
+      "price": "",
+      "url": "https://link.coupang.com/a/jcMucv5MLQ",
+      "image": "./images/58.jpg",
+      "coupang": true,
+      "jobId": "f0648051-54dd-482b-a687-15cdc6b1ebf5",
+      "createdAt": "2026-12-04T09:34:38.475Z"
+    },
     {
       "no": 55,
       "name": "미니 가방 실러 2 in 1 충전식 가방 실러 히트 씰 커터 자석 포함 비닐 봉투 스낵 백용 가방 재밀봉 기계",
@@ -17,7 +27,7 @@
     },
     {
       "no": 36,
-      "name": "Mexholin열쇠고리 라이터 키체인 평생 열쇠고리형 충전 10000회 캠핑용 키링 방풍Mexholin",
+      "name": "열쇠고리 성냥 라이터 키체인 평생 열쇠고리형 충전 10000회 캠핑용 키링 방풍",
       "price": "",
       "url": "https://link.coupang.com/a/i6PMJdvzVs",
       "image": "./images/36.jpg",
