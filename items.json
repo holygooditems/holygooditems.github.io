@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-04T10:45:41.435Z",
+  "updatedAt": "2026-12-04T12:21:11.200Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 61,
+      "name": "배터리 케이스 아이폰17에어, 아이폰17, 17프로, 17프로맥스",
+      "price": "",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8380989&pageKey=9541182561&itemId=28460566226&vendorItemId=95410987415&traceid=V0-153-a8039e677ee298c2&requestid=20261204211659267323742449&token=31850C%7CMIXED&pt=0&slot=3",
+      "image": "./images/61.jpg",
+      "coupang": true,
+      "jobId": "eadc639d-77a1-422c-85ff-cc7235f4b775",
+      "createdAt": "2026-12-04T12:20:04.079Z"
+    },
     {
       "no": 60,
       "name": "허리 끈 빠짐 해결 고무줄 끼우개, 실버, 4개",
