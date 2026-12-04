@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-04T09:36:37.171Z",
+  "updatedAt": "2026-12-04T10:11:27.246Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 59,
+      "name": "귤껍질까기 필러 1세트",
+      "price": "",
+      "url": "https://link.coupang.com/a/jcO2u1PzZ6",
+      "image": "./images/59.jpg",
+      "coupang": true,
+      "jobId": "b3d59f74-c497-4f36-b3a5-8e90de11eacd",
+      "createdAt": "2026-12-04T10:10:31.415Z"
+    },
     {
       "no": 58,
       "name": "스텐304 커터 나이프",
