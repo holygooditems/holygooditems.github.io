@@ -1,239 +1,209 @@
 {
-  "updatedAt": "2026-12-04T13:41:45.752Z",
-  "channel": {
-    "name": "신박템 🐒",
-    "handle": "@holygooditems"
+ "updatedAt": "2026-12-05T00:39:57.000Z",
+ "channel": {
+  "name": "신박템 🐒",
+  "handle": "@holygooditems"
+ },
+ "items": [
+  {
+   "no": 62,
+   "name": "240W 고속충전 접이식 스탠드 케이블 C타입 휴대폰 충전기 케이블 충전 중 사용 가능 일체형 거치대",
+   "price": "",
+   "url": "https://link.coupang.com/a/jc34bmLkui",
+   "image": "./images/62.jpg",
+   "coupang": true,
+   "jobId": "1036de75-3dd2-4ec2-aacf-4b5b724a49e6",
+   "createdAt": "2026-12-04T13:40:27.249Z"
   },
-  "items": [
-    {
-      "no": 62,
-      "name": "240W 고속충전 접이식 스탠드 케이블 C타입 휴대폰 충전기 케이블 충전 중 사용 가능 일체형 거치대",
-      "price": "",
-      "url": "https://link.coupang.com/a/jc34bmLkui",
-      "image": "./images/62.jpg",
-      "coupang": true,
-      "jobId": "1036de75-3dd2-4ec2-aacf-4b5b724a49e6",
-      "createdAt": "2026-12-04T13:40:27.249Z"
-    },
-    {
-      "no": 61,
-      "name": "배터리 케이스 아이폰17에어, 아이폰17, 17프로, 17프로맥스",
-      "price": "",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8380989&pageKey=9541182561&itemId=28460566226&vendorItemId=95410987415&traceid=V0-153-a8039e677ee298c2&requestid=20261204211659267323742449&token=31850C%7CMIXED&pt=0&slot=3",
-      "image": "./images/61.jpg",
-      "coupang": true,
-      "jobId": "eadc639d-77a1-422c-85ff-cc7235f4b775",
-      "createdAt": "2026-12-04T12:20:04.079Z"
-    },
-    {
-      "no": 60,
-      "name": "허리 끈 빠짐 해결 고무줄 끼우개, 실버, 4개",
-      "price": "",
-      "url": "https://link.coupang.com/a/jcRsQzznEa",
-      "image": "./images/60.jpg",
-      "coupang": true,
-      "jobId": "edaba646-ffd6-4817-95de-c11f93abdb3e",
-      "createdAt": "2026-12-04T10:44:16.766Z"
-    },
-    {
-      "no": 59,
-      "name": "귤껍질까기 필러 1세트",
-      "price": "",
-      "url": "https://link.coupang.com/a/jcO2u1PzZ6",
-      "image": "./images/59.jpg",
-      "coupang": true,
-      "jobId": "b3d59f74-c497-4f36-b3a5-8e90de11eacd",
-      "createdAt": "2026-12-04T10:10:31.415Z"
-    },
-    {
-      "no": 58,
-      "name": "스텐304 커터 나이프",
-      "price": "",
-      "url": "https://link.coupang.com/a/jcMucv5MLQ",
-      "image": "./images/58.jpg",
-      "coupang": true,
-      "jobId": "f0648051-54dd-482b-a687-15cdc6b1ebf5",
-      "createdAt": "2026-12-04T09:34:38.475Z"
-    },
-    {
-      "no": 55,
-      "name": "미니 가방 실러 2 in 1 충전식 가방 실러 히트 씰 커터 자석 포함 비닐 봉투 스낵 백용 가방 재밀봉 기계",
-      "price": "",
-      "url": "https://link.coupang.com/a/i9UjL3TqDs",
-      "image": "./images/55.jpg",
-      "coupang": true,
-      "jobId": "3bef4909-6e6f-4b12-85d8-25447e123b90",
-      "createdAt": "2026-12-02T15:59:00.721Z"
-    },
-    {
-      "no": 36,
-      "name": "열쇠고리 성냥 라이터 키체인 평생 열쇠고리형 충전 10000회 캠핑용 키링 방풍",
-      "price": "",
-      "url": "https://link.coupang.com/a/i6PMJdvzVs",
-      "image": "./images/36.jpg",
-      "coupang": true,
-      "jobId": "899ca256-3371-45ed-b7ae-57943f4bcd26",
-      "createdAt": "2026-11-30T19:34:58.109Z"
-    },
-    {
-      "no": 35,
-      "name": "초강력 무선 에어건 핸디형 미니 터보 송풍기 차량용 컴퓨터 먼지제거 캠핑용 다용도 노즐 세트, 블랙",
-      "price": "",
-      "url": "https://link.coupang.com/a/i6Npy8ExkO",
-      "image": "./images/35.jpg",
-      "coupang": true,
-      "jobId": "54004dff-da17-4a9b-8a8b-4440ce8c479f",
-      "createdAt": "2026-11-30T19:00:59.631Z"
-    },
-    {
-      "no": 32,
-      "name": "미니 불멍 오일 스토브 감성 캠핑 버너 휴대용 차박 장비 겨울 캠핑 용품 연료 미포함, 실버",
-      "price": "",
-      "url": "https://link.coupang.com/a/i5SpzpxjqK",
-      "image": "./images/32.jpg",
-      "coupang": true,
-      "jobId": "1d75fc62-8f5b-4745-8377-b2d80e399f13",
-      "createdAt": "2026-11-30T05:40:14.074Z"
-    },
-    {
-      "no": 31,
-      "name": "KC인증 겸용 발열장갑 반장갑 3단 온도조절 60분 자동전원차단 PI 발열시트 3000mAh 분리형 배터리 C-type 유선 충전 세탁가",
-      "price": "",
-      "url": "https://link.coupang.com/a/i5PkBjowqi",
-      "image": "./images/31.jpg",
-      "coupang": true,
-      "jobId": "854409c5-2f7e-420c-b3e6-ce653c363342",
-      "createdAt": "2026-11-30T05:01:05.235Z"
-    },
-    {
-      "no": 30,
-      "name": "프리미엄 직사각형 미니 화로 듀얼와이드 + 에탄올 고체 연료 30g x 20p 세트",
-      "price": "",
-      "url": "https://link.coupang.com/a/i5Kje8IZdk",
-      "image": "./images/30.jpg",
-      "coupang": true,
-      "jobId": "14f0d4da-5ad4-43e9-8243-ef6ad9999a07",
-      "createdAt": "2026-11-30T03:49:49.062Z"
-    },
-    {
-      "no": 24,
-      "name": "듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p",
-      "price": "",
-      "url": "https://link.coupang.com/a/i4clisxrkO",
-      "image": "./images/24.jpg",
-      "coupang": true,
-      "jobId": "440890c5-ade8-4af1-a2e5-111ccf3087bb",
-      "createdAt": "2026-11-29T05:27:19.033Z"
-    },
-    {
-      "no": 22,
-      "name": "차량용 스노우체인 편리하게 붙이는 스노우패치",
-      "price": "",
-      "url": "https://link.coupang.com/a/i37xbZLtBc",
-      "image": "./images/22.jpg",
-      "coupang": true,
-      "jobId": "f1fdee45-69cf-4824-bc11-8629bbc642d0",
-      "createdAt": "2026-11-29T04:19:02.427Z"
-    },
-    {
-      "no": 21,
-      "name": "미니온풍기 가정용 욕실 사무실 화장실 온풍기 캠핑용 터치",
-      "price": "",
-      "url": "https://link.coupang.com/a/i343YZaK4W",
-      "image": "./images/21.jpg",
-      "coupang": true,
-      "jobId": "0a7a2598-014c-4d70-94f4-f2146a46a75a",
-      "createdAt": "2026-11-29T03:46:18.178Z"
-    },
-    {
-      "no": 19,
-      "name": "눈덩이 발사기 눈싸움 장난감 눈뭉치 투척기 겨울 야외 눈놀이 도구 슈터 눈싸움 용품 총 모형 공룡",
-      "price": "",
-      "url": "https://link.coupang.com/a/i30eP1RSou",
-      "image": "./images/19.jpg",
-      "coupang": true,
-      "jobId": "aa5b496a-d4c5-4d0c-bf79-dad72c4b8ea2",
-      "createdAt": "2026-11-29T02:38:48.825Z"
-    },
-    {
-      "no": 18,
-      "name": "얼음3초컷 텀블러 믹서기 무선 휴대용 미니 블렌더, 크림 화이트",
-      "price": "",
-      "url": "https://link.coupang.com/a/i3VyQIaUma",
-      "image": "./images/18.jpg",
-      "coupang": true,
-      "jobId": "5552001e-0f18-4a2f-8517-fa8453f490bf",
-      "createdAt": "2026-11-29T01:32:33.085Z"
-    },
-    {
-      "no": 17,
-      "name": "무타공 접착식 다용도 슬라이딩 선반, 단일색상",
-      "price": "",
-      "url": "https://link.coupang.com/a/i3S0OOoe9A",
-      "image": "./images/17.jpg",
-      "coupang": true,
-      "jobId": "8652980f-81c9-4015-bfca-1b3a5fa76a06",
-      "createdAt": "2026-11-29T00:57:33.666Z"
-    },
-    {
-      "no": 16,
-      "name": "열고 닫으면 청소 끝, 신기한 유리창닦이",
-      "price": "",
-      "url": "https://link.coupang.com/a/i3LCtgkAAC",
-      "image": "./images/16.jpg",
-      "coupang": true,
-      "jobId": "71024787-a88d-49ab-a120-6fc65bc4ac5b",
-      "createdAt": "2026-11-28T23:14:39.655Z"
-    },
-    {
-      "no": 10,
-      "name": "전동 눈썹 정리기",
-      "price": "",
-      "url": "https://link.coupang.com/a/i25XJUDbR6",
-      "image": "./images/10.jpg",
-      "coupang": true,
-      "jobId": "2fdd6ea7-237a-46e3-8985-e4b0db1c4f59",
-      "createdAt": "2026-11-28T13:31:12.815Z"
-    },
-    {
-      "no": 9,
-      "name": "휴대용 무선 타이어 공기압 주입기 6000mAh 자동차 차량용 전동 에어펌프 자전거 오토바이 LED, 블랙",
-      "price": "",
-      "url": "https://link.coupang.com/a/i2MSasHUYu",
-      "image": "./images/9.jpg",
-      "coupang": true,
-      "jobId": "90c7cd97-1878-4dc5-a132-c629874fe111",
-      "createdAt": "2026-11-28T09:04:10.722Z"
-    },
-    {
-      "no": 8,
-      "name": "업앤다운1+1",
-      "price": "",
-      "url": "https://link.coupang.com/a/i0ysO1tgSi",
-      "image": "./images/8.jpg",
-      "coupang": true,
-      "jobId": "acf055f2-d8ef-474e-b729-f5c7d7c0a6fd",
-      "createdAt": "2026-11-27T00:45:36.515Z"
-    },
-    {
-      "no": 7,
-      "name": "크리스마스 트리 장식 크리스마스 소품 파티 용품 홈 오너먼트 문틀",
-      "price": "",
-      "url": "https://link.coupang.com/a/iZWccHUJZ6",
-      "image": "./images/7.jpg",
-      "coupang": true,
-      "jobId": "68b409ab-7873-4871-b1c3-cbd8a9132a3e",
-      "createdAt": "2026-11-26T15:42:17.110Z"
-    },
-    {
-      "no": 6,
-      "name": "신선한 위생롤백 대 35cm x 45cm",
-      "price": "",
-      "url": "https://link.coupang.com/a/ipw0Q66s6C",
-      "image": "./images/6.jpg",
-      "coupang": true,
-      "jobId": "ef71a342-af55-44fe-8d70-5afdc4a95773",
-      "createdAt": "2026-11-04T17:21:03.337Z"
-    }
-  ]
+  {
+   "no": 58,
+   "name": "스텐304 커터 나이프",
+   "price": "",
+   "url": "https://link.coupang.com/a/jcMucv5MLQ",
+   "image": "./images/58.jpg",
+   "coupang": true,
+   "jobId": "f0648051-54dd-482b-a687-15cdc6b1ebf5",
+   "createdAt": "2026-12-04T09:34:38.475Z"
+  },
+  {
+   "no": 55,
+   "name": "미니 가방 실러 2 in 1 충전식 가방 실러 히트 씰 커터 자석 포함 비닐 봉투 스낵 백용 가방 재밀봉 기계",
+   "price": "",
+   "url": "https://link.coupang.com/a/i9UjL3TqDs",
+   "image": "./images/55.jpg",
+   "coupang": true,
+   "jobId": "3bef4909-6e6f-4b12-85d8-25447e123b90",
+   "createdAt": "2026-12-02T15:59:00.721Z"
+  },
+  {
+   "no": 36,
+   "name": "열쇠고리 성냥 라이터 키체인 평생 열쇠고리형 충전 10000회 캠핑용 키링 방풍",
+   "price": "",
+   "url": "https://link.coupang.com/a/i6PMJdvzVs",
+   "image": "./images/36.jpg",
+   "coupang": true,
+   "jobId": "899ca256-3371-45ed-b7ae-57943f4bcd26",
+   "createdAt": "2026-11-30T19:34:58.109Z"
+  },
+  {
+   "no": 35,
+   "name": "초강력 무선 에어건 핸디형 미니 터보 송풍기 차량용 컴퓨터 먼지제거 캠핑용 다용도 노즐 세트, 블랙",
+   "price": "",
+   "url": "https://link.coupang.com/a/i6Npy8ExkO",
+   "image": "./images/35.jpg",
+   "coupang": true,
+   "jobId": "54004dff-da17-4a9b-8a8b-4440ce8c479f",
+   "createdAt": "2026-11-30T19:00:59.631Z"
+  },
+  {
+   "no": 32,
+   "name": "미니 불멍 오일 스토브 감성 캠핑 버너 휴대용 차박 장비 겨울 캠핑 용품 연료 미포함, 실버",
+   "price": "",
+   "url": "https://link.coupang.com/a/i5SpzpxjqK",
+   "image": "./images/32.jpg",
+   "coupang": true,
+   "jobId": "1d75fc62-8f5b-4745-8377-b2d80e399f13",
+   "createdAt": "2026-11-30T05:40:14.074Z"
+  },
+  {
+   "no": 31,
+   "name": "KC인증 겸용 발열장갑 반장갑 3단 온도조절 60분 자동전원차단 PI 발열시트 3000mAh 분리형 배터리 C-type 유선 충전 세탁가",
+   "price": "",
+   "url": "https://link.coupang.com/a/i5PkBjowqi",
+   "image": "./images/31.jpg",
+   "coupang": true,
+   "jobId": "854409c5-2f7e-420c-b3e6-ce653c363342",
+   "createdAt": "2026-11-30T05:01:05.235Z"
+  },
+  {
+   "no": 30,
+   "name": "프리미엄 직사각형 미니 화로 듀얼와이드 + 에탄올 고체 연료 30g x 20p 세트",
+   "price": "",
+   "url": "https://link.coupang.com/a/i5Kje8IZdk",
+   "image": "./images/30.jpg",
+   "coupang": true,
+   "jobId": "14f0d4da-5ad4-43e9-8243-ef6ad9999a07",
+   "createdAt": "2026-11-30T03:49:49.062Z"
+  },
+  {
+   "no": 24,
+   "name": "듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p",
+   "price": "",
+   "url": "https://link.coupang.com/a/i4clisxrkO",
+   "image": "./images/24.jpg",
+   "coupang": true,
+   "jobId": "440890c5-ade8-4af1-a2e5-111ccf3087bb",
+   "createdAt": "2026-11-29T05:27:19.033Z"
+  },
+  {
+   "no": 22,
+   "name": "차량용 스노우체인 편리하게 붙이는 스노우패치",
+   "price": "",
+   "url": "https://link.coupang.com/a/i37xbZLtBc",
+   "image": "./images/22.jpg",
+   "coupang": true,
+   "jobId": "f1fdee45-69cf-4824-bc11-8629bbc642d0",
+   "createdAt": "2026-11-29T04:19:02.427Z"
+  },
+  {
+   "no": 21,
+   "name": "미니온풍기 가정용 욕실 사무실 화장실 온풍기 캠핑용 터치",
+   "price": "",
+   "url": "https://link.coupang.com/a/i343YZaK4W",
+   "image": "./images/21.jpg",
+   "coupang": true,
+   "jobId": "0a7a2598-014c-4d70-94f4-f2146a46a75a",
+   "createdAt": "2026-11-29T03:46:18.178Z"
+  },
+  {
+   "no": 19,
+   "name": "눈덩이 발사기 눈싸움 장난감 눈뭉치 투척기 겨울 야외 눈놀이 도구 슈터 눈싸움 용품 총 모형 공룡",
+   "price": "",
+   "url": "https://link.coupang.com/a/i30eP1RSou",
+   "image": "./images/19.jpg",
+   "coupang": true,
+   "jobId": "aa5b496a-d4c5-4d0c-bf79-dad72c4b8ea2",
+   "createdAt": "2026-11-29T02:38:48.825Z"
+  },
+  {
+   "no": 18,
+   "name": "얼음3초컷 텀블러 믹서기 무선 휴대용 미니 블렌더, 크림 화이트",
+   "price": "",
+   "url": "https://link.coupang.com/a/i3VyQIaUma",
+   "image": "./images/18.jpg",
+   "coupang": true,
+   "jobId": "5552001e-0f18-4a2f-8517-fa8453f490bf",
+   "createdAt": "2026-11-29T01:32:33.085Z"
+  },
+  {
+   "no": 17,
+   "name": "무타공 접착식 다용도 슬라이딩 선반, 단일색상",
+   "price": "",
+   "url": "https://link.coupang.com/a/i3S0OOoe9A",
+   "image": "./images/17.jpg",
+   "coupang": true,
+   "jobId": "8652980f-81c9-4015-bfca-1b3a5fa76a06",
+   "createdAt": "2026-11-29T00:57:33.666Z"
+  },
+  {
+   "no": 16,
+   "name": "열고 닫으면 청소 끝, 신기한 유리창닦이",
+   "price": "",
+   "url": "https://link.coupang.com/a/i3LCtgkAAC",
+   "image": "./images/16.jpg",
+   "coupang": true,
+   "jobId": "71024787-a88d-49ab-a120-6fc65bc4ac5b",
+   "createdAt": "2026-11-28T23:14:39.655Z"
+  },
+  {
+   "no": 10,
+   "name": "전동 눈썹 정리기",
+   "price": "",
+   "url": "https://link.coupang.com/a/i25XJUDbR6",
+   "image": "./images/10.jpg",
+   "coupang": true,
+   "jobId": "2fdd6ea7-237a-46e3-8985-e4b0db1c4f59",
+   "createdAt": "2026-11-28T13:31:12.815Z"
+  },
+  {
+   "no": 9,
+   "name": "휴대용 무선 타이어 공기압 주입기 6000mAh 자동차 차량용 전동 에어펌프 자전거 오토바이 LED, 블랙",
+   "price": "",
+   "url": "https://link.coupang.com/a/i2MSasHUYu",
+   "image": "./images/9.jpg",
+   "coupang": true,
+   "jobId": "90c7cd97-1878-4dc5-a132-c629874fe111",
+   "createdAt": "2026-11-28T09:04:10.722Z"
+  },
+  {
+   "no": 8,
+   "name": "업앤다운1+1",
+   "price": "",
+   "url": "https://link.coupang.com/a/i0ysO1tgSi",
+   "image": "./images/8.jpg",
+   "coupang": true,
+   "jobId": "acf055f2-d8ef-474e-b729-f5c7d7c0a6fd",
+   "createdAt": "2026-11-27T00:45:36.515Z"
+  },
+  {
+   "no": 7,
+   "name": "크리스마스 트리 장식 크리스마스 소품 파티 용품 홈 오너먼트 문틀",
+   "price": "",
+   "url": "https://link.coupang.com/a/iZWccHUJZ6",
+   "image": "./images/7.jpg",
+   "coupang": true,
+   "jobId": "68b409ab-7873-4871-b1c3-cbd8a9132a3e",
+   "createdAt": "2026-11-26T15:42:17.110Z"
+  },
+  {
+   "no": 6,
+   "name": "신선한 위생롤백 대 35cm x 45cm",
+   "price": "",
+   "url": "https://link.coupang.com/a/ipw0Q66s6C",
+   "image": "./images/6.jpg",
+   "coupang": true,
+   "jobId": "ef71a342-af55-44fe-8d70-5afdc4a95773",
+   "createdAt": "2026-11-04T17:21:03.337Z"
+  }
+ ]
 }
