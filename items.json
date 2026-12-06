@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-06T06:41:59.970Z",
+  "updatedAt": "2026-12-06T09:07:03.190Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 80,
+      "name": "3중날 팜인쉐이버 전기면도기",
+      "price": "",
+      "url": "https://link.coupang.com/a/jf4eJYPhRc",
+      "image": "./images/80.jpg",
+      "coupang": true,
+      "jobId": "8da45e8f-7ded-450f-a3e7-9648b4a6a61c",
+      "createdAt": "2026-12-06T09:05:52.669Z"
+    },
     {
       "no": 78,
       "name": "딱맞게 적층형 슬라이딩 옷장 수납 옷정리 트레이 선반, 화이트 높은 대형",
