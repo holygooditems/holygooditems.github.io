@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-06T22:55:23.830Z",
+  "updatedAt": "2026-12-06T23:29:31.702Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 96,
+      "name": "프리미엄 센서 도어벨 발신기 + 수신기 세트",
+      "price": "",
+      "url": "https://link.coupang.com/a/jg3R7Lq6EK",
+      "image": "./images/96.jpg",
+      "coupang": true,
+      "jobId": "e700d723-027d-4cd1-9313-572139b8ba85",
+      "createdAt": "2026-12-06T23:28:09.010Z"
+    },
     {
       "no": 95,
       "name": "무타공 설치 두 줄 와이어 빨랫줄 건조대, 블랙",
