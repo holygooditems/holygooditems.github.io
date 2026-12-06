@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:34:22Z",
+  "updatedAt": "2026-12-06T13:55:28.393Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
@@ -24,6 +24,16 @@
       "coupang": true,
       "jobId": "bc926919-52c9-4582-b0b6-7b0574a125fd",
       "createdAt": "2026-12-06T06:40:02.807Z"
+    },
+    {
+      "no": 65,
+      "name": "다용도 서랍 오거나이저, 01 하얀색, 1세트",
+      "price": "",
+      "url": "https://link.coupang.com/a/jgoQAekxZA",
+      "image": "./images/65.jpg",
+      "coupang": true,
+      "jobId": "fbb07c75-b504-4a19-8ab9-4a3af82be1f2",
+      "createdAt": "2026-12-04T22:01:49.543Z"
     },
     {
       "no": 62,
