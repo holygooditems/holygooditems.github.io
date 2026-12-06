@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-06T09:07:06.971Z",
+  "updatedAt": "2026-12-06T10:16:43.397Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 82,
+      "name": "강력흡착식 무타공 벽부착 빨래건조대폴딩 오픈 베란다 창문, 그레이",
+      "price": "",
+      "url": "https://link.coupang.com/a/jf9dOlwTiC",
+      "image": "./images/82.jpg",
+      "coupang": true,
+      "jobId": "b2c11865-a768-4fc8-81e0-face3fef8e31",
+      "createdAt": "2026-12-06T10:15:38.855Z"
+    },
     {
       "no": 80,
       "name": "3중날 팜인쉐이버 전기면도기",
