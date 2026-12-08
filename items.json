@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-08T04:05:12.490Z",
+  "updatedAt": "2026-12-08T09:08:59.822Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 103,
+      "name": "배수구 집게 하수구뚫는기구 하수구 머리카락 청소 집게",
+      "price": "",
+      "url": "https://link.coupang.com/a/jjobKpkCL6",
+      "image": "./images/103.jpg",
+      "coupang": true,
+      "jobId": "f4f365ba-9c8e-4468-a76c-6af17f5b5f2c",
+      "createdAt": "2026-12-08T09:07:05.848Z"
+    },
     {
       "no": 96,
       "name": "프리미엄 센서 도어벨 발신기 + 수신기 세트",
