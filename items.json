@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-09T16:28:40.175Z",
+  "updatedAt": "2026-12-09T17:04:33.920Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 123,
+      "name": "풀라스 2in1 접이식 휴대용 핸디형 스팀다리미 추천 여행용 가정용 미니 핸드 핸디 스팀 다리미 초경량 의류 clothes ste",
+      "price": "",
+      "url": "https://link.coupang.com/a/jlAZv1cz2O",
+      "image": "./images/123.jpg",
+      "coupang": true,
+      "jobId": "fa4f01a0-a9b0-4597-baa9-3bc360c162eb",
+      "createdAt": "2026-12-09T17:01:38.371Z"
+    },
     {
       "no": 122,
       "name": "스마트 컬러 자동 장우산",
