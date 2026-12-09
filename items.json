@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-09T15:19:29.957Z",
+  "updatedAt": "2026-12-09T15:53:33.947Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 121,
+      "name": "스틸 페이퍼 클립",
+      "price": "",
+      "url": "https://link.coupang.com/a/jlvXGBtFxA",
+      "image": "./images/121.jpg",
+      "coupang": true,
+      "jobId": "a28496fe-6a3a-4616-8f16-a508c9032fc8",
+      "createdAt": "2026-12-09T15:51:39.593Z"
+    },
     {
       "no": 120,
       "name": "오리지니크 무선 스텐 자동 디스펜서 270ml, 실버",
