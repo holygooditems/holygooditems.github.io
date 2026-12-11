@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-11T03:53:41.980Z",
+  "updatedAt": "2026-12-11T04:28:54.025Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 129,
+      "name": "무타공 욕실선반 일자형 정리대, 실버",
+      "price": "",
+      "url": "https://link.coupang.com/a/jn2PCpF2M8",
+      "image": "./images/129.jpg",
+      "coupang": true,
+      "jobId": "9879efaa-c807-405f-81f2-e61adc2deff6",
+      "createdAt": "2026-12-11T04:26:23.279Z"
+    },
     {
       "no": 126,
       "name": "긴 캔들 캠핑 감성 점화기",
