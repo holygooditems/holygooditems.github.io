@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-11T04:28:58.554Z",
+  "updatedAt": "2026-12-11T18:33:31.729Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 131,
+      "name": "베개",
+      "price": "",
+      "url": "https://link.coupang.com/a/jo1burJNzE",
+      "image": "./images/131.jpg",
+      "coupang": true,
+      "jobId": "2eb55ef7-c9c0-4ca3-85a8-39544fc7ced5",
+      "createdAt": "2026-12-11T18:31:18.921Z"
+    },
     {
       "no": 129,
       "name": "무타공 욕실선반 일자형 정리대, 실버",
