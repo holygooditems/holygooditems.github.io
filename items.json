@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-11T02:06:27.048Z",
+  "updatedAt": "2026-12-11T02:45:10.584Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 126,
+      "name": "긴 캔들 캠핑 감성 점화기",
+      "price": "",
+      "url": "https://link.coupang.com/a/jnVpGSLI4q",
+      "image": "./images/126.jpg",
+      "coupang": true,
+      "jobId": "459bebcc-29ee-4297-ad2c-3ca0637ad4f3",
+      "createdAt": "2026-12-11T02:43:20.730Z"
+    },
     {
       "no": 125,
       "name": "캔 압축기, 혼합색상",
