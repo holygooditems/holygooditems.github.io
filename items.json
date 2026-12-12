@@ -1,15 +1,25 @@
 {
-  "updatedAt": "2026-12-12T20:46:37.873Z",
+  "updatedAt": "2026-12-12T22:47:55.553Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
     {
+      "no": 134,
+      "name": "가정용 3D프린터 자동 입문용 교육용 필라멘트 세트, 필라멘트 3롤, C",
+      "price": "",
+      "url": "https://link.coupang.com/a/jqYgIzQROK",
+      "image": "./images/134.jpg",
+      "coupang": true,
+      "jobId": "8a0376b0-a1fd-48f5-9311-94d4bdb77011",
+      "createdAt": "2026-12-12T22:45:56.397Z"
+    },
+    {
       "no": 132,
       "name": "맥세이프 미니 초경량 광각 촬영 모드 원터치 블루투스 사각 지지 셀카봉 삼각대, 블랙",
       "price": "",
-      "url": "https://link.coupang.com/a/jqPy1Yw5Ce",
+      "url": "https://link.coupang.com/a/jqYlJi9ima",
       "image": "./images/132.jpg",
       "coupang": true,
       "jobId": "0b5c8fa8-2f33-45e2-b8a8-e79433788f1c",
@@ -19,7 +29,7 @@
       "no": 131,
       "name": "베개",
       "price": "",
-      "url": "https://link.coupang.com/a/jo1burJNzE",
+      "url": "https://link.coupang.com/a/jqYlJJeqQK",
       "image": "./images/131.jpg",
       "coupang": true,
       "jobId": "2eb55ef7-c9c0-4ca3-85a8-39544fc7ced5",
@@ -29,7 +39,7 @@
       "no": 129,
       "name": "무타공 욕실선반 일자형 정리대, 실버",
       "price": "",
-      "url": "https://link.coupang.com/a/jn2PCpF2M8",
+      "url": "https://link.coupang.com/a/jqYlJZEUN2",
       "image": "./images/129.jpg",
       "coupang": true,
       "jobId": "9879efaa-c807-405f-81f2-e61adc2deff6",
@@ -97,7 +107,7 @@
     },
     {
       "no": 120,
-      "name": "오리지니크 무선 스텐 자동 디스펜서 270ml, 실버",
+      "name": "무선 스텐 자동 디스펜서 270ml, 실버",
       "price": "",
       "url": "https://link.coupang.com/a/jltvLitIsu",
       "image": "./images/120.jpg",
@@ -127,7 +137,7 @@
     },
     {
       "no": 109,
-      "name": "욕실용 방수 터치 휴대폰 거치대, 화이트",
+      "name": "방수 터치 휴대폰 거치대, 화이트",
       "price": "",
       "url": "https://link.coupang.com/a/jj1KW7OQEK",
       "image": "./images/109.jpg",
