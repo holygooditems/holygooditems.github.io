@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-11T18:33:33.297Z",
+  "updatedAt": "2026-12-12T20:46:36.373Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 132,
+      "name": "맥세이프 미니 초경량 광각 촬영 모드 원터치 블루투스 사각 지지 셀카봉 삼각대, 블랙",
+      "price": "",
+      "url": "https://link.coupang.com/a/jqPy1Yw5Ce",
+      "image": "./images/132.jpg",
+      "coupang": true,
+      "jobId": "0b5c8fa8-2f33-45e2-b8a8-e79433788f1c",
+      "createdAt": "2026-12-12T20:44:10.796Z"
+    },
     {
       "no": 131,
       "name": "베개",
