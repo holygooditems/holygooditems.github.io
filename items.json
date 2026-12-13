@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-13T10:29:31.861Z",
+  "updatedAt": "2026-12-13T11:40:42.322Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 138,
+      "name": "캠핑용 휴대용 빔프로젝터",
+      "price": "",
+      "url": "https://link.coupang.com/a/jrRsTZYplA",
+      "image": "./images/138.jpg",
+      "coupang": true,
+      "jobId": "31761c21-6197-42a2-a060-690439ee97b4",
+      "createdAt": "2026-12-13T11:37:28.367Z"
+    },
     {
       "no": 136,
       "name": "4in1 무선 멀티 자동 손톱깎이 충전식 전동 손톱깎이, 화이트A",
