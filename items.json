@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-13T11:40:46.601Z",
+  "updatedAt": "2026-12-13T14:53:25.027Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 140,
+      "name": "타일 보수제 욕실 바닥 벽 깨진 금간 대리석 도자기 틈새 충진 크랙 수리",
+      "price": "",
+      "url": "https://link.coupang.com/a/jr5cyptUXs",
+      "image": "./images/140.jpg",
+      "coupang": true,
+      "jobId": "16d7003e-6c9d-47dd-84ad-5dc9f041373d",
+      "createdAt": "2026-12-13T14:49:48.539Z"
+    },
     {
       "no": 138,
       "name": "캠핑용 휴대용 빔프로젝터",
