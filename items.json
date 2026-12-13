@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-12T22:47:57.057Z",
+  "updatedAt": "2026-12-13T10:29:30.347Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 136,
+      "name": "4in1 무선 멀티 자동 손톱깎이 충전식 전동 손톱깎이, 화이트A",
+      "price": "",
+      "url": "https://link.coupang.com/a/jrMn25XMGG",
+      "image": "./images/136.jpg",
+      "coupang": true,
+      "jobId": "ce61e6a8-7f6e-49d2-a5b5-213583ced165",
+      "createdAt": "2026-12-13T10:21:29.113Z"
+    },
     {
       "no": 134,
       "name": "가정용 3D프린터 자동 입문용 교육용 필라멘트 세트, 필라멘트 3롤, C",
