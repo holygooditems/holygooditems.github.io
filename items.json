@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-13T19:52:36.616Z",
+  "updatedAt": "2026-12-13T23:11:56.973Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 149,
+      "name": "다용도 선반 진열장, 3단, 화이트우드",
+      "price": "",
+      "url": "https://link.coupang.com/a/jsEGAM1zUa",
+      "image": "./images/149.jpg",
+      "coupang": true,
+      "jobId": "ca30fd90-64dd-4012-ab49-55af93a258ec",
+      "createdAt": "2026-12-13T23:06:14.985Z"
+    },
     {
       "no": 147,
       "name": "무타공 작은창 실내창 창문빨래건조대 CMG, 단일색상",
