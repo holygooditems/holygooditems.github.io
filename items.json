@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-13T16:05:23.472Z",
+  "updatedAt": "2026-12-13T17:33:58.032Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 143,
+      "name": "스텐 티 인퓨저",
+      "price": "",
+      "url": "https://link.coupang.com/a/jsgFA45EEm",
+      "image": "./images/143.jpg",
+      "coupang": true,
+      "jobId": "a2830d3c-bcb6-44ae-b424-641fa70c2c87",
+      "createdAt": "2026-12-13T17:24:50.273Z"
+    },
     {
       "no": 142,
       "name": "대형 TV 전동 회전 브라켓 리모컨 원격 스탠드 거치대",
