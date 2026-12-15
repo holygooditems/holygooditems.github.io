@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-14T00:26:32.901Z",
+  "updatedAt": "2026-12-15T10:12:09.675Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 155,
+      "name": "AI + 144개 + 클립형 AI 이어폰 오픈형 무선 노이즈 캔슬링 고음질 실시간 기",
+      "price": "",
+      "url": "https://link.coupang.com/a/ju4VOmDgjI",
+      "image": "./images/155.jpg",
+      "coupang": true,
+      "jobId": "d209809b-625d-4911-98d4-bbf9c2436535",
+      "createdAt": "2026-12-15T10:06:32.100Z"
+    },
     {
       "no": 149,
       "name": "다용도 선반 진열장, 3단, 화이트우드",
