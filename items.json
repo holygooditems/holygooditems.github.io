@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-19T19:00:11.969Z",
+  "updatedAt": "2026-12-19T21:55:49.063Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 167,
+      "name": "스마트폰 C타입 미니 열선 전기 라이터 무충전 휴대용 방풍 점화기",
+      "price": "",
+      "url": "https://link.coupang.com/a/jCwS6WAcDc",
+      "image": "./images/167.jpg",
+      "coupang": true,
+      "jobId": "05406c32-b4fd-4c37-b713-1875fde6ac06",
+      "createdAt": "2026-12-19T21:51:49.765Z"
+    },
     {
       "no": 163,
       "name": "3in1 실리콘제거기 스크래퍼 마감용 셀프시공",
