@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-19T16:37:11.163Z",
+  "updatedAt": "2026-12-19T19:00:08.116Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 163,
+      "name": "3in1 실리콘제거기 스크래퍼 마감용 셀프시공",
+      "price": "",
+      "url": "https://link.coupang.com/a/jCkkFRyp2G",
+      "image": "./images/163.jpg",
+      "coupang": true,
+      "jobId": "7c7c4cda-79c7-47bb-bf7a-7f0c0002c214",
+      "createdAt": "2026-12-19T18:57:28.369Z"
+    },
     {
       "no": 161,
       "name": "벽걸이 접이식 테이블 벽 평수 책상판 벽면 책상 소형, 1인용, 타임폴딩 책장 테이블 A 라운드 코너 설치포함 75x6",
