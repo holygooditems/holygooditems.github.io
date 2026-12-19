@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-16T21:55:11.623Z",
+  "updatedAt": "2026-12-19T12:14:00.597Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 157,
+      "name": "정전기 방지 키홀더",
+      "price": "",
+      "url": "https://link.coupang.com/a/jBRhJMlXbw",
+      "image": "./images/157.jpg",
+      "coupang": true,
+      "jobId": "896bcf09-8f72-4f51-923a-db80e09b5bf0",
+      "createdAt": "2026-12-19T12:08:12.680Z"
+    },
     {
       "no": 156,
       "name": "클립 나만의 AI 비서 오픈형 동시통역 무선 블루투스 이어폰, 실버 블랙, 5시간, 방수가능, 실버 블랙",
