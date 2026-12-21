@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-21T08:24:51.771Z",
+  "updatedAt": "2026-12-21T11:53:56.664Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 176,
+      "name": "가정용 UV C 귀금속 안경 세척 살균 2in1 대용량 초음파세척기",
+      "price": "",
+      "url": "https://link.coupang.com/a/jE9DyljK68",
+      "image": "./images/176.jpg",
+      "coupang": true,
+      "jobId": "fb1835dc-34ad-4f54-b97b-a32e57deb448",
+      "createdAt": "2026-12-21T11:49:41.404Z"
+    },
     {
       "no": 175,
       "name": "캔 압축기",
