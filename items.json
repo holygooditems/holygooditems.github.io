@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-21T00:05:06.931Z",
+  "updatedAt": "2026-12-21T08:24:50.018Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 175,
+      "name": "캔 압축기",
+      "price": "",
+      "url": "https://link.coupang.com/a/jEUGNrHU6u",
+      "image": "./images/175.jpg",
+      "coupang": true,
+      "jobId": "20e8de55-cbdf-42e3-a973-ac47e29878d0",
+      "createdAt": "2026-12-21T08:16:12.628Z"
+    },
     {
       "no": 172,
       "name": "귀걸이 피어싱 청소 스틱 오리지널 140회",
