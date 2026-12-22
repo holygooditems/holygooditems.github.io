@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-22T04:34:08.436Z",
+  "updatedAt": "2026-12-22T22:36:33.814Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 179,
+      "name": "디지털 전자 스마트 와이파이 액자 앨범 10인치",
+      "price": "",
+      "url": "https://link.coupang.com/a/jHyqwzCRfU",
+      "image": "./images/179.jpg",
+      "coupang": true,
+      "jobId": "a756f058-9d9e-48d3-b7c4-18546f1ebfab",
+      "createdAt": "2026-12-22T22:30:58.314Z"
+    },
     {
       "no": 177,
       "name": "맥세이프 냉각쿨링 차량용 고속 무선충전기 송풍구형+대쉬보드형 18W 시거잭 포함, 블랙",
