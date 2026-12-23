@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-23T02:22:34.822Z",
+  "updatedAt": "2026-12-23T03:20:49.363Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 185,
+      "name": "버튼 스위치 차임벨 초인종 현관벨 푸쉬스위치 눌음 푸시",
+      "price": "",
+      "url": "https://link.coupang.com/a/jHSLCAqeqW",
+      "image": "./images/185.jpg",
+      "coupang": true,
+      "jobId": "f660c406-d20b-47b4-91ef-503071b0f51f",
+      "createdAt": "2026-12-23T03:17:11.232Z"
+    },
     {
       "no": 184,
       "name": "배수구 청소 클리너 후크 10개",
