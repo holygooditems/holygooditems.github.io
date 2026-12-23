@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-23T03:20:52.843Z",
+  "updatedAt": "2026-12-23T15:51:28.983Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 186,
+      "name": "3개세트 무타공 자석 도어스토퍼 3M 문닫힘 방지 고정용",
+      "price": "",
+      "url": "https://link.coupang.com/a/jIKobRoWxo",
+      "image": "./images/186.jpg",
+      "coupang": true,
+      "jobId": "49999af9-25f4-4b70-bda4-aaf112938586",
+      "createdAt": "2026-12-23T15:46:41.410Z"
+    },
     {
       "no": 185,
       "name": "버튼 스위치 차임벨 초인종 현관벨 푸쉬스위치 눌음 푸시",
