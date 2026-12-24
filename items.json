@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-24T18:55:25.876Z",
+  "updatedAt": "2026-12-24T20:52:52.666Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 197,
+      "name": "스팀다리미 1000 시리즈",
+      "price": "",
+      "url": "https://link.coupang.com/a/jKKTipYM44",
+      "image": "./images/197.jpg",
+      "coupang": true,
+      "jobId": "23f792bf-b0cf-48a7-8df8-11371f1307ee",
+      "createdAt": "2026-12-24T20:49:43.068Z"
+    },
     {
       "no": 196,
       "name": "지팡이 3발",
