@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-24T05:41:25.680Z",
+  "updatedAt": "2026-12-24T07:38:11.018Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 192,
+      "name": "접이식 변기의자 이동식 좌변기 노인용 높이조절 튼튼한",
+      "price": "",
+      "url": "https://link.coupang.com/a/jJP6h4iW5u",
+      "image": "./images/192.jpg",
+      "coupang": true,
+      "jobId": "d3ab8f35-6838-4f92-96d0-854f6fb747b1",
+      "createdAt": "2026-12-24T07:34:38.413Z"
+    },
     {
       "no": 190,
       "name": "자동 핸드워시 주방세제 디스펜서",
