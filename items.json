@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-23T15:51:31.016Z",
+  "updatedAt": "2026-12-24T00:50:33.655Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 187,
+      "name": "여행수납 무선 전동 펌프 포함, 1세트, 12매입",
+      "price": "",
+      "url": "https://link.coupang.com/a/jJmV3husiy",
+      "image": "./images/187.jpg",
+      "coupang": true,
+      "jobId": "f2400bf4-bab6-4a44-a1ca-5a6549610c9f",
+      "createdAt": "2026-12-24T00:47:41.971Z"
+    },
     {
       "no": 186,
       "name": "3개세트 무타공 자석 도어스토퍼 3M 문닫힘 방지 고정용",
