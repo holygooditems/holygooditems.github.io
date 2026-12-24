@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-24T18:14:23.673Z",
+  "updatedAt": "2026-12-24T18:55:23.702Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 196,
+      "name": "지팡이 3발",
+      "price": "",
+      "url": "https://link.coupang.com/a/jKCuKpffJQ",
+      "image": "./images/196.jpg",
+      "coupang": true,
+      "jobId": "982b207c-8b5c-4513-a90f-df5e94d58198",
+      "createdAt": "2026-12-24T18:52:28.941Z"
+    },
     {
       "no": 195,
       "name": "제거제 옷 로고 프린팅 제거제 스티커 제거제 리무버 제거제 인쇄 패턴 라벨 제거 얼룩 강력 제거 세척 클리너",
