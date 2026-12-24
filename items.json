@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-24T21:33:30.138Z",
+  "updatedAt": "2026-12-24T22:49:24.855Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 199,
+      "name": "받침대 화이트 운반 길이조절 다용도 이동바퀴, 1세트",
+      "price": "",
+      "url": "https://link.coupang.com/a/jKTcTMrCY8",
+      "image": "./images/199.jpg",
+      "coupang": true,
+      "jobId": "58a265c9-8818-49bf-baa8-f3f14a913aec",
+      "createdAt": "2026-12-24T22:46:26.677Z"
+    },
     {
       "no": 197,
       "name": "스팀다리미 1000 시리즈",
