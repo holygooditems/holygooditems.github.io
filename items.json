@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-24T01:01:49.359Z",
+  "updatedAt": "2026-12-24T02:31:04.514Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 190,
+      "name": "자동 핸드워시 주방세제 디스펜서",
+      "price": "",
+      "url": "https://link.coupang.com/a/jJt6HFhd7s",
+      "image": "./images/190.jpg",
+      "coupang": true,
+      "jobId": "acd4e85a-7cb8-447b-bdc8-5db9de5a9a45",
+      "createdAt": "2026-12-24T02:28:14.365Z"
+    },
     {
       "no": 188,
       "name": "회전걸레 세척 탈수통 + 밀대봉 + 극세사 걸레 4p, 1세트",
