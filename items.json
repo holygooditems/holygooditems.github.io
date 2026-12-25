@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-25T17:09:37.597Z",
+  "updatedAt": "2026-12-25T17:45:43.039Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 203,
+      "name": "오프너 스테인리스 뚜껑 따개",
+      "price": "",
+      "url": "https://link.coupang.com/a/jMcqNMY7vo",
+      "image": "./images/203.jpg",
+      "coupang": true,
+      "jobId": "3ca6d55a-7a62-4a96-9863-e037b5363e28",
+      "createdAt": "2026-12-25T17:43:26.510Z"
+    },
     {
       "no": 202,
       "name": "1초컷 바늘귀 실꿰기 실끼우기",
