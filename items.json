@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-25T17:45:44.732Z",
+  "updatedAt": "2026-12-25T20:21:50.875Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 204,
+      "name": "배수구 청소 클리너 후크",
+      "price": "",
+      "url": "https://link.coupang.com/a/jMnAwIXA0O",
+      "image": "./images/204.jpg",
+      "coupang": true,
+      "jobId": "01318be0-1a38-4c12-a1e1-97cd8a735f43",
+      "createdAt": "2026-12-25T20:18:40.617Z"
+    },
     {
       "no": 203,
       "name": "오프너 스테인리스 뚜껑 따개",
