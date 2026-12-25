@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-24T22:49:27.241Z",
+  "updatedAt": "2026-12-25T15:55:48.698Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 200,
+      "name": "다기능 스팀청소기 핸디 고압, 화이트",
+      "price": "",
+      "url": "https://link.coupang.com/a/jL4xBxwV6y",
+      "image": "./images/200.jpg",
+      "coupang": true,
+      "jobId": "7e5a684a-5b5a-4003-82f5-14015bfe9d01",
+      "createdAt": "2026-12-25T15:51:43.521Z"
+    },
     {
       "no": 199,
       "name": "받침대 화이트 운반 길이조절 다용도 이동바퀴, 1세트",
