@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-25T15:55:50.316Z",
+  "updatedAt": "2026-12-25T16:34:00.413Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 201,
+      "name": "실리콘 싱크대 물막이 와이드 75cm, 퓨어화이트",
+      "price": "",
+      "url": "https://link.coupang.com/a/jL7iuIAc4y",
+      "image": "./images/201.jpg",
+      "coupang": true,
+      "jobId": "8bd5d48f-8815-4b4a-b0a7-7d82f69a6c9d",
+      "createdAt": "2026-12-25T16:31:19.280Z"
+    },
     {
       "no": 200,
       "name": "다기능 스팀청소기 핸디 고압, 화이트",
