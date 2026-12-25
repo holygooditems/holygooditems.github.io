@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-25T20:21:52.830Z",
+  "updatedAt": "2026-12-25T21:35:17.406Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 205,
+      "name": "불편한 분들을 위한 노인 목욕의자, 혼합색상",
+      "price": "",
+      "url": "https://link.coupang.com/a/jMsON4xmGO",
+      "image": "./images/205.jpg",
+      "coupang": true,
+      "jobId": "8d6ee00f-a660-416a-ac22-54439f74a479",
+      "createdAt": "2026-12-25T21:31:48.851Z"
+    },
     {
       "no": 204,
       "name": "배수구 청소 클리너 후크",
