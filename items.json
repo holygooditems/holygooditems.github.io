@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-25T16:34:02.047Z",
+  "updatedAt": "2026-12-25T17:09:35.170Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 202,
+      "name": "1초컷 바늘귀 실꿰기 실끼우기",
+      "price": "",
+      "url": "https://link.coupang.com/a/jL9QTsDbZk",
+      "image": "./images/202.jpg",
+      "coupang": true,
+      "jobId": "57ea2de4-76ab-4ecc-bf35-c1c1e52c1814",
+      "createdAt": "2026-12-25T17:07:27.157Z"
+    },
     {
       "no": 201,
       "name": "실리콘 싱크대 물막이 와이드 75cm, 퓨어화이트",
