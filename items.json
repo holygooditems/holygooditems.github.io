@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-26T18:29:10.589Z",
+  "updatedAt": "2026-12-26T19:06:08.538Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 208,
+      "name": "접이식 이동식 반신욕, 밀크",
+      "price": "",
+      "url": "https://link.coupang.com/a/jNW4TqJ0dU",
+      "image": "./images/208.jpg",
+      "coupang": true,
+      "jobId": "292a9a20-33ee-485c-95b4-c29e809655aa",
+      "createdAt": "2026-12-26T19:02:57.354Z"
+    },
     {
       "no": 207,
       "name": "전자레인지용 1인밥솥 860ml 간편 취사 밥솥, 블랙",
@@ -794,16 +804,6 @@
       "coupang": true,
       "jobId": "acf055f2-d8ef-474e-b729-f5c7d7c0a6fd",
       "createdAt": "2026-11-27T00:45:36.515Z"
-    },
-    {
-      "no": 7,
-      "name": "크리스마스 트리 장식 크리스마스 소품 파티 용품 홈 오너먼트 문틀",
-      "price": "",
-      "url": "https://link.coupang.com/a/iZWccHUJZ6",
-      "image": "./images/7.jpg",
-      "coupang": true,
-      "jobId": "68b409ab-7873-4871-b1c3-cbd8a9132a3e",
-      "createdAt": "2026-11-26T15:42:17.110Z"
     }
   ]
 }
