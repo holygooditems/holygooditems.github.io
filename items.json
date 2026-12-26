@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-26T19:43:14.758Z",
+  "updatedAt": "2026-12-26T20:19:27.636Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 210,
+      "name": "각질 제거 바디브러쉬 롱핸들 샤워브러시 천연 돈모 마사지, 화이트, 1개입",
+      "price": "",
+      "url": "https://link.coupang.com/a/jN2jsei9iC",
+      "image": "./images/210.jpg",
+      "coupang": true,
+      "jobId": "6985dbdf-31f7-401e-9c25-290913af53db",
+      "createdAt": "2026-12-26T20:16:15.014Z"
+    },
     {
       "no": 209,
       "name": "주방 걸이형 휴지통 다용도 냄새차단 쓰레기통, C 블랙",
@@ -794,16 +804,6 @@
       "coupang": true,
       "jobId": "2fdd6ea7-237a-46e3-8985-e4b0db1c4f59",
       "createdAt": "2026-11-28T13:31:12.815Z"
-    },
-    {
-      "no": 9,
-      "name": "휴대용 무선 타이어 공기압 주입기 6000mAh 자동차 차량용 전동 에어펌프 자전거 오토바이 LED, 블랙",
-      "price": "",
-      "url": "https://link.coupang.com/a/i2MSasHUYu",
-      "image": "./images/9.jpg",
-      "coupang": true,
-      "jobId": "90c7cd97-1878-4dc5-a132-c629874fe111",
-      "createdAt": "2026-11-28T09:04:10.722Z"
     }
   ]
 }
