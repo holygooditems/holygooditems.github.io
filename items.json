@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-26T20:19:30.667Z",
+  "updatedAt": "2026-12-26T20:59:13.900Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 211,
+      "name": "만능지렛대 가구이동 바닥보호, 1세트",
+      "price": "",
+      "url": "https://link.coupang.com/a/jN48X0MdLo",
+      "image": "./images/211.jpg",
+      "coupang": true,
+      "jobId": "47d1a3ed-c839-4c44-968a-8e449888a37c",
+      "createdAt": "2026-12-26T20:56:17.855Z"
+    },
     {
       "no": 210,
       "name": "각질 제거 바디브러쉬 롱핸들 샤워브러시 천연 돈모 마사지, 화이트, 1개입",
@@ -794,16 +804,6 @@
       "coupang": true,
       "jobId": "71024787-a88d-49ab-a120-6fc65bc4ac5b",
       "createdAt": "2026-11-28T23:14:39.655Z"
-    },
-    {
-      "no": 10,
-      "name": "전동 눈썹 정리기",
-      "price": "",
-      "url": "https://link.coupang.com/a/i25XJUDbR6",
-      "image": "./images/10.jpg",
-      "coupang": true,
-      "jobId": "2fdd6ea7-237a-46e3-8985-e4b0db1c4f59",
-      "createdAt": "2026-11-28T13:31:12.815Z"
     }
   ]
 }
