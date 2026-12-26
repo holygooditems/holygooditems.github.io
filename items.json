@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-26T19:06:10.213Z",
+  "updatedAt": "2026-12-26T19:43:12.705Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 209,
+      "name": "주방 걸이형 휴지통 다용도 냄새차단 쓰레기통, C 블랙",
+      "price": "",
+      "url": "https://link.coupang.com/a/jNZJmYJPRQ",
+      "image": "./images/209.jpg",
+      "coupang": true,
+      "jobId": "ba41541a-1159-4cee-8f7b-caf7185777fa",
+      "createdAt": "2026-12-26T19:40:32.654Z"
+    },
     {
       "no": 208,
       "name": "접이식 이동식 반신욕, 밀크",
@@ -794,16 +804,6 @@
       "coupang": true,
       "jobId": "90c7cd97-1878-4dc5-a132-c629874fe111",
       "createdAt": "2026-11-28T09:04:10.722Z"
-    },
-    {
-      "no": 8,
-      "name": "업앤다운1+1",
-      "price": "",
-      "url": "https://link.coupang.com/a/i0ysO1tgSi",
-      "image": "./images/8.jpg",
-      "coupang": true,
-      "jobId": "acf055f2-d8ef-474e-b729-f5c7d7c0a6fd",
-      "createdAt": "2026-11-27T00:45:36.515Z"
     }
   ]
 }
