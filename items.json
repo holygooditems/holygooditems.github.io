@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-26T16:27:08.801Z",
+  "updatedAt": "2026-12-26T18:29:08.332Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 207,
+      "name": "전자레인지용 1인밥솥 860ml 간편 취사 밥솥, 블랙",
+      "price": "",
+      "url": "https://link.coupang.com/a/jNUryB5Kfs",
+      "image": "./images/207.jpg",
+      "coupang": true,
+      "jobId": "8363a041-4465-40b0-9474-83f32c7c5566",
+      "createdAt": "2026-12-26T18:26:50.026Z"
+    },
     {
       "no": 205,
       "name": "불편한 분들을 위한 노인 목욕의자, 혼합색상",
