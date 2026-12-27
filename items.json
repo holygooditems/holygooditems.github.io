@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-26T20:59:15.532Z",
+  "updatedAt": "2026-12-27T15:21:04.831Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 212,
+      "name": "공중부양 화분 공중에 뜨는 자기부상 무중력 데스크 인테리어 집들이",
+      "price": "",
+      "url": "https://link.coupang.com/a/jPlQNgHYWG",
+      "image": "./images/212.jpg",
+      "coupang": true,
+      "jobId": "927f2cdb-0eba-4fc3-892a-1de10d131afd",
+      "createdAt": "2026-12-27T15:15:57.232Z"
+    },
     {
       "no": 211,
       "name": "만능지렛대 가구이동 바닥보호, 1세트",
@@ -794,16 +804,6 @@
       "coupang": true,
       "jobId": "8652980f-81c9-4015-bfca-1b3a5fa76a06",
       "createdAt": "2026-11-29T00:57:33.666Z"
-    },
-    {
-      "no": 16,
-      "name": "열고 닫으면 청소 끝, 신기한 유리창닦이",
-      "price": "",
-      "url": "https://link.coupang.com/a/i3LCtgkAAC",
-      "image": "./images/16.jpg",
-      "coupang": true,
-      "jobId": "71024787-a88d-49ab-a120-6fc65bc4ac5b",
-      "createdAt": "2026-11-28T23:14:39.655Z"
     }
   ]
 }
