@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-27T19:20:26.318Z",
+  "updatedAt": "2026-12-27T19:58:20.442Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 218,
+      "name": "일반형 용 대",
+      "price": "",
+      "url": "https://link.coupang.com/a/jPFH23lyRE",
+      "image": "./images/218.jpg",
+      "coupang": true,
+      "jobId": "7797d526-c85a-4bce-bb30-02c1710a888e",
+      "createdAt": "2026-12-27T19:55:47.277Z"
+    },
     {
       "no": 217,
       "name": "4개 세트 강아지 녹음벨 버튼 애견 말하기 훈련벨 말하는 강아지벨 의사 소통 부저 언어벨 간식 교육용 학습 녹음 간식벨",
@@ -794,16 +804,6 @@
       "coupang": true,
       "jobId": "f1fdee45-69cf-4824-bc11-8629bbc642d0",
       "createdAt": "2026-11-29T04:19:02.427Z"
-    },
-    {
-      "no": 21,
-      "name": "미니온풍기 가정용 욕실 사무실 화장실 온풍기 캠핑용 터치",
-      "price": "",
-      "url": "https://link.coupang.com/a/i343YZaK4W",
-      "image": "./images/21.jpg",
-      "coupang": true,
-      "jobId": "0a7a2598-014c-4d70-94f4-f2146a46a75a",
-      "createdAt": "2026-11-29T03:46:18.178Z"
     }
   ]
 }
