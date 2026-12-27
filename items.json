@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-27T15:57:07.141Z",
+  "updatedAt": "2026-12-27T16:37:46.935Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 214,
+      "name": "공중부양 조명 회전 인테리어 마그네틱",
+      "price": "",
+      "url": "https://link.coupang.com/a/jPrnx87RZY",
+      "image": "./images/214.jpg",
+      "coupang": true,
+      "jobId": "52108520-51f9-4c5d-8e13-2973738464d7",
+      "createdAt": "2026-12-27T16:35:11.193Z"
+    },
     {
       "no": 212,
       "name": "공중부양 화분 공중에 뜨는 자기부상 무중력 데스크 인테리어 집들이",
@@ -794,16 +804,6 @@
       "coupang": true,
       "jobId": "5552001e-0f18-4a2f-8517-fa8453f490bf",
       "createdAt": "2026-11-29T01:32:33.085Z"
-    },
-    {
-      "no": 17,
-      "name": "무타공 접착식 다용도 슬라이딩 선반, 단일색상",
-      "price": "",
-      "url": "https://link.coupang.com/a/i3S0OOoe9A",
-      "image": "./images/17.jpg",
-      "coupang": true,
-      "jobId": "8652980f-81c9-4015-bfca-1b3a5fa76a06",
-      "createdAt": "2026-11-29T00:57:33.666Z"
     }
   ]
 }
