@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-28T20:08:25.614Z",
+  "updatedAt": "2026-12-28T21:31:00.153Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 224,
+      "name": "자기부상 공중부양 육각 화분 다육이 소형 식물 인테리어 조명 개업 집들이 선물",
+      "price": "",
+      "url": "https://link.coupang.com/a/jRreAcbnoq",
+      "image": "./images/224.jpg",
+      "coupang": true,
+      "jobId": "3a1e396c-6ab2-4142-99b2-c25e32bce32a",
+      "createdAt": "2026-12-28T21:22:01.165Z"
+    },
     {
       "no": 222,
       "name": "3in1 멀티 바늘꿰기",
@@ -794,16 +804,6 @@
       "coupang": true,
       "jobId": "14f0d4da-5ad4-43e9-8243-ef6ad9999a07",
       "createdAt": "2026-11-30T03:49:49.062Z"
-    },
-    {
-      "no": 24,
-      "name": "듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p",
-      "price": "",
-      "url": "https://link.coupang.com/a/i4clisxrkO",
-      "image": "./images/24.jpg",
-      "coupang": true,
-      "jobId": "440890c5-ade8-4af1-a2e5-111ccf3087bb",
-      "createdAt": "2026-11-29T05:27:19.033Z"
     }
   ]
 }
