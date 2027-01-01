@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2027-01-01T13:42:16.352Z",
+  "updatedAt": "2027-01-01T15:51:22.732Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 232,
+      "name": "촬영용 드론 입문용드론 초 입문용",
+      "price": "",
+      "url": "https://link.coupang.com/a/jXGv5Tjzie",
+      "image": "./images/232.jpg",
+      "coupang": true,
+      "jobId": "3534b4c7-89f5-48e2-8602-0dbf69c8ab9a",
+      "createdAt": "2027-01-01T15:47:38.161Z"
+    },
     {
       "no": 231,
       "name": "LED 스마트 필터 샤워기 + 필터4p 필터 화장실 욕실 LED샤워기",
@@ -14,6 +24,16 @@
       "coupang": true,
       "jobId": "45b13191-8d69-4bfe-9f41-f4c01708f1dc",
       "createdAt": "2027-01-01T13:10:59.436Z"
+    },
+    {
+      "no": 230,
+      "name": "차량용 LED 제스처 라이트 무선 리모컨 4가지 손 모양 패턴",
+      "price": "",
+      "url": "https://link.coupang.com/a/jXsOqWOFB6",
+      "image": "./images/230.jpg",
+      "coupang": true,
+      "jobId": "556ef759-0d2a-46ca-91d0-c5370449d1ab",
+      "createdAt": "2027-01-01T12:34:40.432Z"
     },
     {
       "no": 229,
@@ -784,16 +804,6 @@
       "coupang": true,
       "jobId": "899ca256-3371-45ed-b7ae-57943f4bcd26",
       "createdAt": "2026-11-30T19:34:58.109Z"
-    },
-    {
-      "no": 35,
-      "name": "초강력 무선 에어건 핸디형 미니 터보 송풍기 차량용 컴퓨터 먼지제거 캠핑용 다용도 노즐 세트, 블랙",
-      "price": "",
-      "url": "https://link.coupang.com/a/i6Npy8ExkO",
-      "image": "./images/35.jpg",
-      "coupang": true,
-      "jobId": "54004dff-da17-4a9b-8a8b-4440ce8c479f",
-      "createdAt": "2026-11-30T19:00:59.631Z"
     }
   ]
 }
