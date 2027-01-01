@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2027-01-01T19:42:00.836Z",
+  "updatedAt": "2027-01-01T21:26:14.267Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 236,
+      "name": "프리미엄 자기부상 공중부양 피규어 디스플레이 스탠드|360도 자동 회전|최대 400g 지지|건담 레고 아트토이 장식장|인테리어",
+      "price": "",
+      "url": "https://link.coupang.com/a/jX4wekSz3k",
+      "image": "./images/236.jpg",
+      "coupang": true,
+      "jobId": "a68f4e1f-a341-415b-9dc2-32c10aa52b1d",
+      "createdAt": "2027-01-01T21:23:58.209Z"
+    },
     {
       "no": 234,
       "name": "JoYouth 표정 바라클라바 풀페이스 마스크 겨울 스키 스노보드 얼굴 목 커버 여행 사진 인싸템 8종",
@@ -34,6 +44,16 @@
       "coupang": true,
       "jobId": "45b13191-8d69-4bfe-9f41-f4c01708f1dc",
       "createdAt": "2027-01-01T13:10:59.436Z"
+    },
+    {
+      "no": 230,
+      "name": "차량용 LED 제스처 라이트 무선 리모컨 4가지 손 모양 패턴",
+      "price": "",
+      "url": "https://link.coupang.com/a/jXsOqWOFB6",
+      "image": "./images/230.jpg",
+      "coupang": true,
+      "jobId": "556ef759-0d2a-46ca-91d0-c5370449d1ab",
+      "createdAt": "2027-01-01T12:34:40.432Z"
     },
     {
       "no": 229,
@@ -784,16 +804,6 @@
       "coupang": true,
       "jobId": "f0648051-54dd-482b-a687-15cdc6b1ebf5",
       "createdAt": "2026-12-04T09:34:38.475Z"
-    },
-    {
-      "no": 55,
-      "name": "미니 가방 실러 2 in 1 충전식 가방 실러 히트 씰 커터 자석 포함 비닐 봉투 스낵 백용 가방 재밀봉 기계",
-      "price": "",
-      "url": "https://link.coupang.com/a/i9UjL3TqDs",
-      "image": "./images/55.jpg",
-      "coupang": true,
-      "jobId": "3bef4909-6e6f-4b12-85d8-25447e123b90",
-      "createdAt": "2026-12-02T15:59:00.721Z"
     }
   ]
 }
