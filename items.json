@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2027-01-01T22:43:58.544Z",
+  "updatedAt": "2027-01-01T23:20:47.271Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 238,
+      "name": "공중부양 달 무드등 2in1 스마트폰 무선충전기 겸용|감성 인테리어 조명 침실 수면등 집들이 선물 터치식/낙하방지",
+      "price": "",
+      "url": "https://link.coupang.com/a/jYcCB4CXTw",
+      "image": "./images/238.jpg",
+      "coupang": true,
+      "jobId": "1d75ac98-d207-4b42-8786-ad4641a37a2c",
+      "createdAt": "2027-01-01T23:11:40.569Z"
+    },
     {
       "no": 237,
       "name": "공중부양 지구본 무드등 인테리어 무중력 별자리 회전 자기부양 LED 자력 자기부상지구본, 34. 8인치 20CM 짙은 파랑 색상변화",
@@ -54,6 +64,16 @@
       "coupang": true,
       "jobId": "45b13191-8d69-4bfe-9f41-f4c01708f1dc",
       "createdAt": "2027-01-01T13:10:59.436Z"
+    },
+    {
+      "no": 230,
+      "name": "차량용 LED 제스처 라이트 무선 리모컨 4가지 손 모양 패턴",
+      "price": "",
+      "url": "https://link.coupang.com/a/jXsOqWOFB6",
+      "image": "./images/230.jpg",
+      "coupang": true,
+      "jobId": "556ef759-0d2a-46ca-91d0-c5370449d1ab",
+      "createdAt": "2027-01-01T12:34:40.432Z"
     },
     {
       "no": 229,
@@ -784,16 +804,6 @@
       "coupang": true,
       "jobId": "fbb07c75-b504-4a19-8ab9-4a3af82be1f2",
       "createdAt": "2026-12-04T22:01:49.543Z"
-    },
-    {
-      "no": 62,
-      "name": "240W 고속충전 접이식 스탠드 케이블 C타입 휴대폰 충전기 케이블 충전 중 사용 가능 일체형 거치대",
-      "price": "",
-      "url": "https://link.coupang.com/a/jc34bmLkui",
-      "image": "./images/62.jpg",
-      "coupang": true,
-      "jobId": "1036de75-3dd2-4ec2-aacf-4b5b724a49e6",
-      "createdAt": "2026-12-04T13:40:27.249Z"
     }
   ]
 }
