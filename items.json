@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2026-12-29T00:48:51.596Z",
+  "updatedAt": "2027-01-01T11:26:50.239Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 229,
+      "name": "초슬림 스마트 감지 조명 현관 센서등 led 동작감지 센서등 붙이는 led 조명 무선 센서등 led 충전식, 20cm-2W",
+      "price": "",
+      "url": "https://link.coupang.com/a/jXnCT8ongO",
+      "image": "./images/229.jpg",
+      "coupang": true,
+      "jobId": "64bcf0ca-2012-493e-a10d-80ceeaf0c87e",
+      "createdAt": "2027-01-01T11:23:25.661Z"
+    },
     {
       "no": 224,
       "name": "자기부상 공중부양 육각 화분 다육이 소형 식물 인테리어 조명 개업 집들이 선물",
@@ -794,16 +804,6 @@
       "coupang": true,
       "jobId": "854409c5-2f7e-420c-b3e6-ce653c363342",
       "createdAt": "2026-11-30T05:01:05.235Z"
-    },
-    {
-      "no": 30,
-      "name": "프리미엄 직사각형 미니 화로 듀얼와이드 + 에탄올 고체 연료 30g x 20p 세트",
-      "price": "",
-      "url": "https://link.coupang.com/a/i5Kje8IZdk",
-      "image": "./images/30.jpg",
-      "coupang": true,
-      "jobId": "14f0d4da-5ad4-43e9-8243-ef6ad9999a07",
-      "createdAt": "2026-11-30T03:49:49.062Z"
     }
   ]
 }
