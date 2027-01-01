@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2027-01-01T15:59:17.601Z",
+  "updatedAt": "2027-01-01T18:13:06.966Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 234,
+      "name": "JoYouth 표정 바라클라바 풀페이스 마스크 겨울 스키 스노보드 얼굴 목 커버 여행 사진 인싸템 8종",
+      "price": "",
+      "url": "https://link.coupang.com/a/jXQIiuIHKu",
+      "image": "./images/234.jpg",
+      "coupang": true,
+      "jobId": "85a2123e-0401-4082-979c-0a3bd877cbd8",
+      "createdAt": "2027-01-01T18:10:57.164Z"
+    },
     {
       "no": 232,
       "name": "촬영용 드론 입문용드론 초 입문용",
@@ -24,6 +34,16 @@
       "coupang": true,
       "jobId": "45b13191-8d69-4bfe-9f41-f4c01708f1dc",
       "createdAt": "2027-01-01T13:10:59.436Z"
+    },
+    {
+      "no": 230,
+      "name": "차량용 LED 제스처 라이트 무선 리모컨 4가지 손 모양 패턴",
+      "price": "",
+      "url": "https://link.coupang.com/a/jXsOqWOFB6",
+      "image": "./images/230.jpg",
+      "coupang": true,
+      "jobId": "556ef759-0d2a-46ca-91d0-c5370449d1ab",
+      "createdAt": "2027-01-01T12:34:40.432Z"
     },
     {
       "no": 229,
@@ -784,16 +804,6 @@
       "coupang": true,
       "jobId": "3bef4909-6e6f-4b12-85d8-25447e123b90",
       "createdAt": "2026-12-02T15:59:00.721Z"
-    },
-    {
-      "no": 36,
-      "name": "열쇠고리 성냥 라이터 키체인 평생 열쇠고리형 충전 10000회 캠핑용 키링 방풍",
-      "price": "",
-      "url": "https://link.coupang.com/a/i6PMJdvzVs",
-      "image": "./images/36.jpg",
-      "coupang": true,
-      "jobId": "899ca256-3371-45ed-b7ae-57943f4bcd26",
-      "createdAt": "2026-11-30T19:34:58.109Z"
     }
   ]
 }
