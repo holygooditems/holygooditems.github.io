@@ -1,10 +1,30 @@
 {
-  "updatedAt": "2027-01-01T13:03:05.845Z",
+  "updatedAt": "2027-01-01T13:15:54.104Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 231,
+      "name": "LED 스마트 필터 샤워기 + 필터4p 필터 화장실 욕실 LED샤워기",
+      "price": "",
+      "url": "https://link.coupang.com/a/jXvoy0Xh2y",
+      "image": "./images/231.jpg",
+      "coupang": true,
+      "jobId": "45b13191-8d69-4bfe-9f41-f4c01708f1dc",
+      "createdAt": "2027-01-01T13:10:59.436Z"
+    },
+    {
+      "no": 230,
+      "name": "차량용 LED 제스처 라이트 무선 리모컨 4가지 손 모양 패턴",
+      "price": "",
+      "url": "https://link.coupang.com/a/jXsOqWOFB6",
+      "image": "./images/230.jpg",
+      "coupang": true,
+      "jobId": "556ef759-0d2a-46ca-91d0-c5370449d1ab",
+      "createdAt": "2027-01-01T12:34:40.432Z"
+    },
     {
       "no": 229,
       "name": "초슬림 스마트 감지 조명 현관 센서등 led 동작감지 센서등 붙이는 led 조명 무선 센서등 led 충전식, 20cm-2W",
@@ -784,16 +804,6 @@
       "coupang": true,
       "jobId": "54004dff-da17-4a9b-8a8b-4440ce8c479f",
       "createdAt": "2026-11-30T19:00:59.631Z"
-    },
-    {
-      "no": 32,
-      "name": "미니 불멍 오일 스토브 감성 캠핑 버너 휴대용 차박 장비 겨울 캠핑 용품 연료 미포함, 실버",
-      "price": "",
-      "url": "https://link.coupang.com/a/i5SpzpxjqK",
-      "image": "./images/32.jpg",
-      "coupang": true,
-      "jobId": "1d75fc62-8f5b-4745-8377-b2d80e399f13",
-      "createdAt": "2026-11-30T05:40:14.074Z"
     }
   ]
 }
