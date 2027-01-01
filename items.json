@@ -1,10 +1,20 @@
 {
-  "updatedAt": "2027-01-01T21:42:23.430Z",
+  "updatedAt": "2027-01-01T22:36:05.101Z",
   "channel": {
     "name": "신박템 🐒",
     "handle": "@holygooditems"
   },
   "items": [
+    {
+      "no": 237,
+      "name": "공중부양 지구본 무드등 인테리어 무중력 별자리 회전 자기부양 LED 자력 자기부상지구본, 34. 8인치 20CM 짙은 파랑 색상변화",
+      "price": "",
+      "url": "https://link.coupang.com/a/jX9vspspum",
+      "image": "./images/237.jpg",
+      "coupang": true,
+      "jobId": "da4ec3b0-a5b7-4562-8eaa-e9718abf8721",
+      "createdAt": "2027-01-01T22:33:49.216Z"
+    },
     {
       "no": 236,
       "name": "프리미엄 자기부상 공중부양 피규어 디스플레이 스탠드|360도 자동 회전|최대 400g 지지|건담 레고 아트토이 장식장|인테리어",
@@ -44,6 +54,16 @@
       "coupang": true,
       "jobId": "45b13191-8d69-4bfe-9f41-f4c01708f1dc",
       "createdAt": "2027-01-01T13:10:59.436Z"
+    },
+    {
+      "no": 230,
+      "name": "차량용 LED 제스처 라이트 무선 리모컨 4가지 손 모양 패턴",
+      "price": "",
+      "url": "https://link.coupang.com/a/jXsOqWOFB6",
+      "image": "./images/230.jpg",
+      "coupang": true,
+      "jobId": "556ef759-0d2a-46ca-91d0-c5370449d1ab",
+      "createdAt": "2027-01-01T12:34:40.432Z"
     },
     {
       "no": 229,
@@ -784,16 +804,6 @@
       "coupang": true,
       "jobId": "1036de75-3dd2-4ec2-aacf-4b5b724a49e6",
       "createdAt": "2026-12-04T13:40:27.249Z"
-    },
-    {
-      "no": 58,
-      "name": "스텐304 커터 나이프",
-      "price": "",
-      "url": "https://link.coupang.com/a/jcMucv5MLQ",
-      "image": "./images/58.jpg",
-      "coupang": true,
-      "jobId": "f0648051-54dd-482b-a687-15cdc6b1ebf5",
-      "createdAt": "2026-12-04T09:34:38.475Z"
     }
   ]
 }
